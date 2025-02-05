@@ -97,3 +97,5 @@ class GSM8K:
     def score(self, item: Item, completion: str) -> bool:
         pred = extract_prediction(completion)
         return pred is not None and pred == item.answer
+
+# Enhanced
