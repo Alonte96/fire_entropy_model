@@ -105,3 +105,4 @@ def test_triviaqa_empty_completion_is_wrong():
     assert not task.score(item, "")
 
 # improved
+# Enhanced
