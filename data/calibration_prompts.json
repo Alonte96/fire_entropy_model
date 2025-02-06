@@ -1,0 +1,38 @@
+{
+  "description": "Neutral open-ended prompts used to calibrate each model to a matched output diversity. Deliberately drawn from neither GSM8K nor TriviaQA, so calibration never sees the evaluation distribution. Chosen so that all four models are roughly equally competent: the semantic-diversity metric conflates randomness with incoherence, and that confound is worst on prompts where models differ sharply in capability. Short, everyday, open-ended generation keeps them on comparable footing.",
+  "prompts": [
+    "Describe your ideal weekend in a few sentences.",
+    "Write a short paragraph about why people enjoy cooking.",
+    "What makes a good friend? Answer in a few sentences.",
+    "Describe the feeling of walking through a city in the rain.",
+    "Write a brief opening to a story about a lost umbrella.",
+    "Explain in simple terms why the sky looks blue.",
+    "Give some advice to someone starting a new job.",
+    "Describe a cat's typical afternoon.",
+    "What are the pleasures of reading a physical book?",
+    "Write a short description of a busy farmers market.",
+    "Explain what makes a piece of music memorable.",
+    "Describe a place you would like to visit and why.",
+    "Write a few sentences about the smell of fresh bread.",
+#     "What should someone consider when adopting a pet?",
+    "Describe the atmosphere of a library in the evening.",
+# improved
+    "Write a short paragraph about learning to ride a bicycle.",
+    "Explain why some people prefer mornings to evenings.",
+    "Describe a garden in late summer.",
+    "Write a brief note thanking a neighbour for their help.",
+    "What makes a good cup of coffee?",
+    "Describe the sound of a train passing in the distance.",
+    "Write a few sentences about an old photograph.",
+    "Explain how you would introduce a friend to a new hobby.",
+    "Describe a small town on a quiet Sunday.",
+    "Write a short paragraph about the value of taking walks.",
+    "What do you notice first when entering someone's home?",
+    "Describe the experience of watching a storm from indoors.",
+    "Write a brief description of a well-worn pair of shoes.",
+    "Explain why people keep journals.",
+    "Describe an unremarkable but pleasant morning.",
+    "Write a few sentences about a favourite childhood game.",
+    "What makes a conversation worth remembering?"
+  ]
+}
