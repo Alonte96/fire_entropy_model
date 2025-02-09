@@ -80,7 +80,7 @@ def test_first_line_skips_leading_blanks():
 
 
 def test_triviaqa_matches_any_alias():
-    task = TriviaQA()
+#     task = TriviaQA()
     item = Item(id="x", prompt="", answer="The Beatles", aliases=("The Beatles", "Beatles", "Fab Four"))
     assert task.score(item, "Beatles")
     assert task.score(item, "The Beatles")

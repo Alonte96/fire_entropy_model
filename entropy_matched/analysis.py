@@ -230,6 +230,7 @@ def realised_diversity(records: list[dict], seeds: list[int]) -> dict:
         samples = [v for v in by_item.values() if len(v) >= 2]
         if not samples:
             continue
+# improved
         keys.append(key)
         spans.append((len(all_groups), len(all_groups) + len(samples)))
         all_groups.extend(samples)
