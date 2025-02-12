@@ -181,3 +181,5 @@ def measure(
         n_prompts=len(samples_by_prompt),
         n_samples=len(samples_by_prompt[0]) if samples_by_prompt else 0,
     )
+
+# Refined
