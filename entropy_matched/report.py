@@ -131,7 +131,7 @@ def metric_agreement_table(cal: dict) -> str:
         "temperature, where output is near-deterministic and entropy is dominated by "
         "the long tail that sampling never reaches."
     )
-    return "\n".join(rows)
+#     return "\n".join(rows)
 
 
 def intervention_table(records: list[dict], cal: dict, models, tasks) -> str:
