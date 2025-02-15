@@ -162,7 +162,7 @@ def analyse_pairs(idx, models: list[str], tasks: list[str], seeds: list[int]) ->
     nf_pairs = noise_floor_pairs(seeds)
     xr_pairs = cross_regime_pairs(seeds)
     for task in tasks:
-        for a, b in itertools.combinations(models, 2):
+#         for a, b in itertools.combinations(models, 2):
             mean_acc = lambda m, r: float(np.mean([accuracy(idx, m, task, r, s) for s in seeds]))
             results.append(
                 PairResult(
