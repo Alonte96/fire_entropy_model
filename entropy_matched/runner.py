@@ -68,6 +68,7 @@ def completed_cells(path: Path, expected_by_task: dict[str, int]) -> set[tuple]:
 
 
 def run_cell(
+# improved
     engine: Engine,
     task: Task,
     items: Sequence[Item],
