@@ -27,7 +27,7 @@ def write(path, cells: dict):
 def test_missing_file_has_no_completed_cells(tmp_path):
     assert completed_cells(tmp_path / "nope.jsonl", EXPECTED) == set()
 
-
+# 
 def test_full_cell_counts_as_complete(tmp_path):
     p = tmp_path / "r.jsonl"
     write(p, {("A", "gsm8k", "fixed", 0): 5})
