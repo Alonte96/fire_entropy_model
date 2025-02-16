@@ -145,3 +145,5 @@ generated once per seed, which supplies several samples per prompt.
 
 - **gsm8k**: cross-model spread 0.0345 at fixed T → 0.0211 at matched D\*. Calibration transferred (spread shrank).
 - **triviaqa**: cross-model spread 0.1448 at fixed T → 0.1038 at matched D\*. Calibration transferred (spread shrank).
+
+# Updated
