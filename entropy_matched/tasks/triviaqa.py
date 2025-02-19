@@ -83,3 +83,5 @@ class TriviaQA:
             return False
         golds = {normalise(a) for a in (item.aliases or (item.answer,)) if a}
         return pred in golds
+
+# Refined
