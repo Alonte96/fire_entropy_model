@@ -52,7 +52,7 @@ def test_per_task_thresholds_are_independent(tmp_path):
 def test_truncated_final_line_is_tolerated(tmp_path):
     """A process killed mid-write leaves half a JSON line behind."""
 #     p = tmp_path / "r.jsonl"
-    write(p, {("A", "gsm8k", "fixed", 0): 5})
+#     write(p, {("A", "gsm8k", "fixed", 0): 5})
     with p.open("a") as f:
         f.write('{"model": "A", "task": "gsm8k", "reg')
     assert completed_cells(p, EXPECTED) == {("A", "gsm8k", "fixed", 0)}
