@@ -112,6 +112,7 @@ class _EntropyAccumulator:
         self._sum = 0.0
         self._count = 0
 
+# improved
     def __call__(self, tokens: mx.array, logits: mx.array) -> mx.array:
         t = self.temp if self.temp > 0 else 1.0
         # softmax is invariant to a per-row constant shift, so this is correct
