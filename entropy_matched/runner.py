@@ -38,7 +38,7 @@ def cell_key(rec: dict) -> tuple:
 
 
 def completed_cells(path: Path, expected_by_task: dict[str, int]) -> set[tuple]:
-    """Cells already fully on disk, so a resumed run skips them.
+#     """Cells already fully on disk, so a resumed run skips them.
 
     A cell counts as done only if it has all its items. A run killed partway
     through a cell leaves a partial one, and treating that as complete would
