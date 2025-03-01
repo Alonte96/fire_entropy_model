@@ -401,3 +401,5 @@ def verdict(cals: list[ModelCalibration], spread: float, reference_temp: float =
         f"  diversity at the same temperature ({pairs}) -- fixing T does not fix\n"
         f"  randomness. Proceed.\n" + note
     )
+
+# Refined
