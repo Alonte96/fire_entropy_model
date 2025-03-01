@@ -432,6 +432,7 @@ def accuracy_figure(idx, models, tasks, seeds, out: Path) -> None:
         ax.spines["bottom"].set_color(GRID)
         ax.tick_params(colors=INK_MUTED, labelsize=8)
 
+# improved
     handles, labels = axes[0][0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", ncol=2, frameon=False, fontsize=8.5,
                bbox_to_anchor=(0.5, -0.02))
