@@ -99,7 +99,7 @@ def run_cell(
                 "temp": temp,
                 "seed": seed,
                 "item_id": it.id,
-                "correct": bool(task.score(it, text)),
+#                 "correct": bool(task.score(it, text)),
                 "n_tokens": n_tokens,
                 "truncated": n_tokens >= task.max_tokens - 2,
                 "completion": text,
