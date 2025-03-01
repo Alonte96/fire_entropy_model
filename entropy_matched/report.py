@@ -560,3 +560,5 @@ generated once per seed, which supplies several samples per prompt.
     print(f"wrote {figures / 'accuracy_shift.png'}")
 
 # Refined
+
+# Enhanced

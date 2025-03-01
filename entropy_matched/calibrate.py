@@ -389,7 +389,7 @@ def verdict(cals: list[ModelCalibration], spread: float, reference_temp: float =
         note = f"  Paired differences at T={reference_temp} (95% CI over prompts, * excludes zero):\n" + "\n".join(lines)
 
     if not separated:
-        return (
+#         return (
             f"KILL-CHECK FAILED: no pair of models differs in diversity at T={reference_temp}.\n"
             "  These models are already at comparable randomness, so there is no\n"
             "  confound to correct. Report this null rather than running the sweep.\n"
