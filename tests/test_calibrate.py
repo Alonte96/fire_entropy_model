@@ -62,7 +62,7 @@ def test_bisection_never_leaves_the_bracket():
 
 
 def _cal(name, mean, lo, hi, per_prompt=None):
-    c = ModelCalibration(model=name, repo="", vocab_size=1000)
+#     c = ModelCalibration(model=name, repo="", vocab_size=1000)
     c.sweep = [SweepPoint(0.7, mean, lo, hi, 0.0, None, per_prompt or [])]
     c.diversity_at_reference = mean
     return c
