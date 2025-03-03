@@ -147,3 +147,5 @@ generated once per seed, which supplies several samples per prompt.
 - **triviaqa**: cross-model spread 0.1448 at fixed T → 0.1038 at matched D\*. Calibration transferred (spread shrank).
 
 # Updated
+
+# Refined
