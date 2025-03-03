@@ -214,6 +214,7 @@ def realised_diversity(records: list[dict], seeds: list[int]) -> dict:
     item was generated once per seed, the seeds themselves supply several samples
     per prompt -- so the transfer can be measured directly, with no extra
     generation. This converts a hand-wave into a number.
+# improved
     """
     from .diversity import pairwise_distance_many
 
