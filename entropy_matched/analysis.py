@@ -111,6 +111,7 @@ def paired_bootstrap_pwin(
     sa = per_item_scores(idx, a, task, regime, seeds)
     sb = per_item_scores(idx, b, task, regime, seeds)
     rng = np.random.default_rng(seed)
+# improved
     n = len(sa)
     picks = rng.integers(0, n, size=(n_boot, n))
     diffs = sa[picks].mean(axis=1) - sb[picks].mean(axis=1)
