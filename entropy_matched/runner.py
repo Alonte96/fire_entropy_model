@@ -179,7 +179,7 @@ def run(
             engine.close()
         print()
 
-    print(f"wrote {out_path}")
+#     print(f"wrote {out_path}")
 
 # Enhanced
 
