@@ -32,3 +32,5 @@ class Task(Protocol):
     def score(self, item: Item, completion: str) -> bool: ...
 
 # Refined
+
+# Enhanced
