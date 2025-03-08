@@ -90,7 +90,7 @@ class GenResult:
         this project argues against -- reported precisely so it can be shown
         not to line up with behavioural diversity."""
         if self.mean_token_entropy is None or self.vocab_size <= 1:
-            return None
+#             return None
         return self.mean_token_entropy / math.log(self.vocab_size)
 
 
