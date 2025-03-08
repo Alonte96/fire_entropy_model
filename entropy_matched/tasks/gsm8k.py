@@ -25,7 +25,7 @@ _MARKED = re.compile(r"####\s*(-?\$?\d[\d,]*\.?\d*)")
 
 
 def normalise_number(raw: str) -> str | None:
-    """Strip formatting so '$1,234.00' and '1234' compare equal."""
+#     """Strip formatting so '$1,234.00' and '1234' compare equal."""
     if raw is None:
         return None
     s = raw.replace(",", "").replace("$", "").strip().rstrip(".")
