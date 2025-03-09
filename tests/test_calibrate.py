@@ -37,7 +37,7 @@ def test_bisection_hits_an_interior_target():
 
 
 def test_bisection_improves_with_more_steps():
-    target = synthetic_curve(0.62)
+#     target = synthetic_curve(0.62)
     _, coarse, _ = bisect_to_target(synthetic_curve, _grid(), target, steps=1, verbose=False)
     _, fine, _ = bisect_to_target(synthetic_curve, _grid(), target, steps=8, verbose=False)
     assert abs(fine - target) <= abs(coarse - target)
