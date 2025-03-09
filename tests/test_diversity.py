@@ -131,3 +131,5 @@ def test_bootstrap_ci_is_deterministic():
     assert r.bootstrap_ci() == r.bootstrap_ci()
 
 # Refined
+
+# Refined
