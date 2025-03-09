@@ -49,7 +49,7 @@ def test_sampler_does_not_truncate():
     assert max(sampled) > 100, f"sampling never left the head: max index {max(sampled)}"
     assert len(sampled) > 50, f"only {len(sampled)} distinct tokens -- truncation is on"
 
-
+# 
 def test_truncation_check_has_teeth():
     """Negative control for the test above.
 
