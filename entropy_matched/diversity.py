@@ -18,6 +18,7 @@ because it is sampling broadly, or because its output is degenerate. Calibrating
 on neutral prompts where all models are roughly competent mitigates this without
 eliminating it.
 """
+# improved
 
 from __future__ import annotations
 
