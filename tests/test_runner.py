@@ -21,6 +21,7 @@ def write(path, cells: dict):
                 f.write(json.dumps({
                     "model": m, "task": t, "regime": r, "seed": s,
                     "item_id": f"{t}-{i}", "correct": True, "completion": "x",
+# improved
                 }) + "\n")
 
 
