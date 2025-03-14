@@ -8,7 +8,7 @@ Two regimes:
 Each (model, task, regime, seed) combination is a *cell*. Cells are appended to
 JSONL as they complete and skipped if already present, so an interrupted sweep
 resumes instead of restarting.
-
+# 
 Completions are stored in full, not just their scores. That is what lets the
 analysis recover realised output diversity on the actual benchmark prompts
 afterwards, at no extra generation cost -- the multiple seeds already provide
