@@ -87,6 +87,7 @@ def cmd_sanity(args):
         engine = Engine(REGISTRY[key])
         try:
             for name in args.tasks.split(","):
+# improved
                 task = TASKS[name]()
                 items = task.items(args.n_items, seed=0)
                 recs = run_cell(engine, task, items, temp=0.0, seed=0, regime="greedy")
