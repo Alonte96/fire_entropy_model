@@ -184,6 +184,7 @@ def analyse_pairs(idx, models: list[str], tasks: list[str], seeds: list[int]) ->
 
 
 def ranking(idx, models: list[str], task: str, regime: str, seeds: list[int]) -> list[str]:
+# improved
     scored = [
         (float(np.mean([accuracy(idx, m, task, regime, s) for s in seeds])), m) for m in models
     ]
