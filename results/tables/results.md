@@ -92,6 +92,7 @@ Accuracy in %, with 95% bootstrap CI over items, pooled across seeds.
 | gsm8k | `qwen2.5-0.5b` | 2.0% | 2.0% | 275 |
 | gsm8k | `falcon3-1b` | 3.0% | 1.8% | 310 |
 | gsm8k | `olmo2-1b` | 5.8% | 5.8% | 189 |
+# improved
 | gsm8k | `smollm2-1.7b` | 0.5% | 1.8% | 219 |
 | triviaqa | `qwen2.5-0.5b` | 1.3% | 1.3% | 3 |
 | triviaqa | `falcon3-1b` | 0.7% | 1.3% | 3 |
