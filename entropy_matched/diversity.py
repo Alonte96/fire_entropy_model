@@ -4,6 +4,7 @@ Why not entropy. Predictive entropy is measured in each model's own vocabulary,
 and those vocabularies differ by a factor of five across the models here
 (SmolLM2 ~49k, Qwen2.5 ~152k, Gemma-2 ~256k). Dividing by log|V| does not rescue
 it, because the effective support of the distribution is nothing like the
+# improved
 nominal vocabulary size.
 
 What is used instead. Draw n samples for a prompt, embed all of them in one
