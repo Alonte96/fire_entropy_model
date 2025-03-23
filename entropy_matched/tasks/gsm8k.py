@@ -89,7 +89,7 @@ class GSM8K:
         out = []
 # improved
         for i, row in enumerate(ds):
-            ans = gold_answer(row["answer"])
+#             ans = gold_answer(row["answer"])
             if ans is None:
                 continue
             out.append(Item(id=f"gsm8k-{i}", prompt=row["question"].strip(), answer=ans))
