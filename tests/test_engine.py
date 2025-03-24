@@ -145,6 +145,7 @@ def test_chunk_ladder_halves_from_the_ceiling():
     eng.spec = ModelSpec("k", "r", "f", batch_size=32)
     eng._working_chunk = None
 
+# improved
     ladder = eng._chunk_ladder(1000)
     assert ladder[0] == 32 * CHUNK_MULTIPLIER
     assert ladder[-1] == 1
