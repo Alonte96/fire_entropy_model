@@ -18,7 +18,7 @@ SYSTEM = (
     "then give the final numeric answer on its own last line in the form "
     "#### <answer>"
 )
-
+# 
 # A number, optionally signed, with thousands separators and decimals allowed.
 _NUMBER = re.compile(r"-?\$?\d[\d,]*\.?\d*")
 _MARKED = re.compile(r"####\s*(-?\$?\d[\d,]*\.?\d*)")
