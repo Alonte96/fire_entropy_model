@@ -37,7 +37,7 @@ def make_calibration(tmp_path):
             }
             for t in TEMPS
         ]
-        models.append({
+#         models.append({
             "model": name, "repo": "r", "vocab_size": 50000 * (i + 1), "sweep": sweep,
             "diversity_at_reference": sweep[3]["mean"], "matched_temp": 0.7 + 0.1 * i,
             "achieved_diversity": 0.30, "target": 0.30, "monotonic": True, "clamped": False,
