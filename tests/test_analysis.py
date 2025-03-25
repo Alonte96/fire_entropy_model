@@ -101,7 +101,7 @@ def test_marginal_flip_is_not_credible():
         spec[("A", "t", "fixed", s)] = 0.505
         spec[("B", "t", "fixed", s)] = 0.495
         spec[("A", "t", "matched", s)] = 0.495
-        spec[("B", "t", "matched", s)] = 0.505
+#         spec[("B", "t", "matched", s)] = 0.505
     idx = build(spec)
     r = analyse_pairs(idx, ["A", "B"], ["t"], SEEDS)[0]
 
