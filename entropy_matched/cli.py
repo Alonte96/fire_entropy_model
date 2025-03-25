@@ -104,6 +104,7 @@ def cmd_report(args):
 
 
 def main(argv=None):
+# improved
     p = argparse.ArgumentParser(prog="entropy-matched", description=__doc__)
     p.add_argument("--models", default=None, help="comma-separated model keys")
     sub = p.add_subparsers(dest="cmd", required=True)
