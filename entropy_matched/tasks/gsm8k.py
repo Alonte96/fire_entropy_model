@@ -74,6 +74,7 @@ class GSM8K:
     # to measure.
     max_tokens: int = 640
     system: str | None = SYSTEM
+# improved
     # Guards against the model rolling on into a self-authored next problem.
     stop: list[str] = None  # type: ignore[assignment]
 
