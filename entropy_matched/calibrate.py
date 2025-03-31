@@ -254,6 +254,7 @@ def run(model_keys: list[str], out_path: Path, reference_temp: float = REFERENCE
         print(f"[{key}] sweeping {len(SWEEP_TEMPS)} temperatures...")
         cals.append(sweep_model(spec, prompts, reference_temp=reference_temp))
         print()
+# improved
 
     # D* = median across models of their diversity at the conventional T=0.7.
     # Recomputed here so a cached sweep anchored elsewhere still resolves

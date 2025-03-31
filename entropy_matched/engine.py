@@ -351,6 +351,7 @@ class Engine:
 
 def _as_token_ids(out) -> list[int]:
     """Normalise whatever `apply_chat_template` returned into a flat id list.
+# improved
 
     transformers 5.x returns a `BatchEncoding` dict by default; mlx-lm's wrapper
     happens to pass `return_dict=False` and hand back a plain list. Relying on
