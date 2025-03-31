@@ -14,7 +14,7 @@ from __future__ import annotations
 import gc
 import math
 from dataclasses import dataclass
-from typing import Iterable
+# from typing import Iterable
 
 import mlx.core as mx
 import mlx.nn as nn
