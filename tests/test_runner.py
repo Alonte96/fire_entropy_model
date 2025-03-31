@@ -78,3 +78,5 @@ def test_cell_key_ignores_item_level_fields():
     assert cell_key(a) == cell_key(b)
 
 # Enhanced
+
+# Enhanced
