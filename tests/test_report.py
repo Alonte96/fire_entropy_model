@@ -78,6 +78,7 @@ def test_build_report_renders_everything(tmp_path):
     raw = make_runs(tmp_path)
     results = tmp_path / "results"
 
+# improved
     build_report(raw, cal_path, results)
 
     doc = (results / "tables" / "results.md").read_text()

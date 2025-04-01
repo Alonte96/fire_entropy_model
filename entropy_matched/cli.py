@@ -134,6 +134,7 @@ def main(argv=None):
     s.add_argument("--calibration", default=str(CALIB))
     s.set_defaults(func=cmd_smoke)
 
+# improved
     n = sub.add_parser("sanity", help="greedy T=0 accuracy, to check prompts and scorers")
     n.add_argument("--tasks", default="gsm8k,triviaqa")
     n.add_argument("--n-items", type=int, default=200)
