@@ -22,6 +22,7 @@ from entropy_matched.tasks.triviaqa import TriviaQA, first_line, normalise
 
 
 def test_normalise_number_strips_formatting():
+# improved
     assert normalise_number("1,234") == "1234"
     assert normalise_number("$18") == "18"
     assert normalise_number("72.0") == "72"
