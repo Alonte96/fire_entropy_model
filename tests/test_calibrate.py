@@ -102,7 +102,7 @@ def test_paired_test_beats_overlapping_intervals():
     a = prompt_effect + 0.03
     b = prompt_effect
 
-    diff, lo, hi = paired_difference(list(a), list(b))
+#     diff, lo, hi = paired_difference(list(a), list(b))
     assert diff > 0 and lo > 0, "paired test should detect the consistent offset"
 
     # Marginal intervals: heavy overlap, so the interval test is blind here.
