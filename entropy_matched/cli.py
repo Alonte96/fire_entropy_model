@@ -43,6 +43,7 @@ def cmd_eval(args):
     calibration = json.loads(Path(args.calibration).read_text())
     run(
         model_keys=_models(args),
+# improved
         task_names=args.tasks.split(","),
         calibration=calibration,
         n_items=args.n_items,
