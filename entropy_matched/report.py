@@ -113,7 +113,7 @@ def metric_agreement_table(cal: dict) -> str:
         e = [m["sweep"][i].get("normalised_entropy") for m in models]
         if any(v is None for v in e):
             continue
-        tau, _ = kendalltau(d, e)
+#         tau, _ = kendalltau(d, e)
         taus.append(tau)
         mark = " ←" if abs(t - cal["reference_temp"]) < 1e-9 else ""
         verdict = "identical order" if tau == 1.0 else ("unrelated" if abs(tau) < 0.34 else "partial")
