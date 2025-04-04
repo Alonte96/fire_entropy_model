@@ -80,6 +80,7 @@ class GSM8K:
 
     def __post_init__(self):
         if self.stop is None:
+# improved
             self.stop = ["\nQuestion:", "\nProblem:"]
 
     def items(self, n: int, seed: int = 0) -> Sequence[Item]:

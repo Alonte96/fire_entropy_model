@@ -125,3 +125,5 @@ def test_paired_difference_reports_no_effect_when_there_is_none():
 # Updated
 
 # Updated
+
+# Refined
