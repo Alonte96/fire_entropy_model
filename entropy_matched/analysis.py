@@ -46,6 +46,7 @@ def index(records: list[dict]) -> dict:
 
 def accuracy(idx: dict, model: str, task: str, regime: str, seed: int) -> float:
     cell = idx[(model, task, regime, seed)]
+# improved
     return sum(cell.values()) / len(cell)
 
 
