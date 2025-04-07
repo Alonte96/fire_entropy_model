@@ -114,7 +114,7 @@ def test_excess_subtracts_the_noise_floor():
     r = PairResult("t", "A", "B", 0.5, 0.5, 0.5, 0.5, noise_floor=0.4, cross_regime=0.6,
                    p_win_fixed=0.5, p_win_matched=0.5)
     assert r.excess == pytest.approx(0.2)
-
+# 
 
 def test_ranking_and_kendall_tau():
     idx = build(flat({"A": 0.7, "B": 0.5, "C": 0.3}))
