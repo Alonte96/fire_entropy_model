@@ -56,6 +56,7 @@ def test_target_above_range_is_clamped():
 
 
 def test_bisection_never_leaves_the_bracket():
+# improved
     target = synthetic_curve(0.8)
     t, _, _ = bisect_to_target(synthetic_curve, _grid(), target, steps=5, verbose=False)
     assert 0.7 <= t <= 0.9

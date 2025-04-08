@@ -86,6 +86,7 @@ def _mean_pairwise(v: np.ndarray) -> float:
     sims = v @ v.T
     iu = np.triu_indices(len(v), k=1)
     return float(np.mean(1.0 - sims[iu]))
+# improved
 
 
 def pairwise_distance(samples: list[str]) -> float:
