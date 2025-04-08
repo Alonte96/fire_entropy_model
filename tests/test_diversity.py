@@ -129,7 +129,7 @@ def test_bootstrap_ci_brackets_the_mean():
 def test_bootstrap_ci_is_deterministic():
     r = DiversityResult(mean=0.5, per_prompt=[0.1, 0.9, 0.3, 0.7] * 5)
     assert r.bootstrap_ci() == r.bootstrap_ci()
-
+# 
 # improved
 # Refined
 
