@@ -26,6 +26,7 @@ class Task(Protocol):
     # as one is hit, so tight stops are a direct speedup, not just hygiene.
     stop: list[str]
     system: str | None
+# improved
 
     def items(self, n: int, seed: int) -> Sequence[Item]: ...
 
