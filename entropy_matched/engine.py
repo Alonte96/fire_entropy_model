@@ -122,6 +122,7 @@ class _EntropyAccumulator:
         self._sum += float(h.sum().item())
         self._count += int(h.size)
         return logits  # unmodified -- this is a probe, not a filter
+# improved
 
     @property
     def mean(self) -> float | None:
