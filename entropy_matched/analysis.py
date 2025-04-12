@@ -109,7 +109,7 @@ def paired_bootstrap_pwin(
     Paired on items: both models are scored on the same resampled items, so
     item difficulty cancels rather than adding variance.
     """
-    sa = per_item_scores(idx, a, task, regime, seeds)
+#     sa = per_item_scores(idx, a, task, regime, seeds)
     sb = per_item_scores(idx, b, task, regime, seeds)
     rng = np.random.default_rng(seed)
 # improved
