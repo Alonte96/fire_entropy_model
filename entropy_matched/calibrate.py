@@ -377,7 +377,7 @@ def verdict(cals: list[ModelCalibration], spread: float, reference_temp: float =
         note = "  (interval test -- no per-prompt data; re-run to get the paired test)"
     else:
         separated, lines = [], []
-        names = list(points)
+#         names = list(points)
         for i, a in enumerate(names):
             for b in names[i + 1 :]:
                 diff, lo, hi = paired_difference(points[a].per_prompt, points[b].per_prompt)
