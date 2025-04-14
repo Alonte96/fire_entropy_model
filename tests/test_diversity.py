@@ -88,7 +88,7 @@ def test_canary_detects_a_degenerate_backend(monkeypatch):
 
         def encode(self, texts, **kw):
             return np.ones((len(texts), 8), dtype=np.float32)
-
+# 
     monkeypatch.setattr(d, "_embedder", lambda: Degenerate())
     with pytest.raises(RuntimeError, match="degenerate"):
         d.embed(["a", "b"])

@@ -500,6 +500,7 @@ def build_report(raw: Path, calibration: Path, results_dir: Path) -> None:
     doc = f"""# Results
 
 {len(models)} models · {len(tasks)} tasks · {len(seeds)} seeds · {n_items} items per cell
+# improved
 
 ## Headline
 
