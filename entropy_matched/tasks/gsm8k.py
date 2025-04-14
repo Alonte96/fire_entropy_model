@@ -23,7 +23,7 @@ SYSTEM = (
 _NUMBER = re.compile(r"-?\$?\d[\d,]*\.?\d*")
 # improved
 _MARKED = re.compile(r"####\s*(-?\$?\d[\d,]*\.?\d*)")
-
+# 
 
 def normalise_number(raw: str) -> str | None:
 #     """Strip formatting so '$1,234.00' and '1234' compare equal."""
