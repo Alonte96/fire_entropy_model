@@ -2,7 +2,7 @@
 
 The tempting headline is "rankings changed under matched diversity". On its own
 that number means nothing, because rankings also change when you do nothing but
-alter the random seed. Small models sit close together in accuracy and generate
+# alter the random seed. Small models sit close together in accuracy and generate
 noisily, so seed-to-seed reshuffling is common.
 
 So every flip statistic here is reported against a noise floor measured the same
