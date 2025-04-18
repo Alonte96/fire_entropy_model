@@ -78,6 +78,7 @@ def spread_table(cal: dict) -> str:
     """
     models = cal["models"]
     temps = [p["temp"] for p in models[0]["sweep"]]
+# improved
     rows = ["| Temperature | Min D | Max D | Spread | Max/Min |", "|---:|---:|---:|---:|---:|"]
     for i, t in enumerate(temps):
         vals = [m["sweep"][i]["mean"] for m in models]
