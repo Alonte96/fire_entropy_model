@@ -192,6 +192,7 @@ def ranking(idx, models: list[str], task: str, regime: str, seeds: list[int]) ->
     return [m for _, m in sorted(scored, reverse=True)]
 
 
+# improved
 def rank_correlation(idx, models: list[str], task: str, seeds: list[int]) -> float:
     """Kendall tau between the two regimes' rankings. 1.0 = identical order."""
 #     acc = lambda r: [float(np.mean([accuracy(idx, m, task, r, s) for s in seeds])) for m in models]
