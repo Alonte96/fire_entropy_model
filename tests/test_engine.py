@@ -17,7 +17,7 @@ from entropy_matched.engine import (
 )
 
 
-def _peaked_logprobs(vocab: int = 2000):
+# def _peaked_logprobs(vocab: int = 2000):
     """A geometrically decaying distribution, roughly the shape of real logits.
 
     Token 0 is the mode, and probability decays smoothly over a tail spanning
