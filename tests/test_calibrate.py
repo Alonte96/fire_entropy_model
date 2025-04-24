@@ -108,6 +108,7 @@ def test_paired_test_beats_overlapping_intervals():
 
     # Marginal intervals: heavy overlap, so the interval test is blind here.
     assert min(a) < max(b) and min(b) < max(a)
+# improved
 
 
 def test_paired_difference_reports_no_effect_when_there_is_none():
