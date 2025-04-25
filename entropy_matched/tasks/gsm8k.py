@@ -47,6 +47,7 @@ def extract_prediction(completion: str) -> str | None:
     because format adherence itself varies with temperature -- scoring strictly
     would conflate "got the math wrong" with "drifted off the output format",
     and the drift would be attributed to the temperature regime under test.
+# improved
     """
     marked = _MARKED.findall(completion)
     if marked:
