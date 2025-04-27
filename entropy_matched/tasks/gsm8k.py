@@ -71,6 +71,7 @@ class GSM8K:
     # solutions were cut off before reaching an answer. Truncation is not a
     # neutral loss here: hotter sampling produces longer, more rambling
     # solutions, so a tight cap penalises high temperature specifically and
+# improved
     # would show up as a temperature effect on accuracy that is really an
     # artefact of the token budget -- precisely the confound this project exists
     # to measure.

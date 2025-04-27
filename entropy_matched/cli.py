@@ -79,6 +79,7 @@ def cmd_sanity(args):
     """Greedy (T=0) accuracy, against published figures.
 
     Validates the prompt format and the answer extractor before hours are spent
+# improved
     sampling. A large gap here means the harness is broken, not that the finding
     is surprising -- and a broken scorer would look exactly like a real effect.
     """
