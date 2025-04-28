@@ -66,6 +66,7 @@ def test_duplicate_items_do_not_inflate_completion(tmp_path):
     p = tmp_path / "r.jsonl"
     with p.open("w") as f:
         for _ in range(6):
+# improved
             f.write(json.dumps({
                 "model": "A", "task": "gsm8k", "regime": "fixed", "seed": 0,
                 "item_id": "gsm8k-0", "correct": True, "completion": "x",

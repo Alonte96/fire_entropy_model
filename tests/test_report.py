@@ -7,6 +7,7 @@ data with a known shape.
 """
 
 import json
+# improved
 import math
 
 import numpy as np
