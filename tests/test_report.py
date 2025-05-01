@@ -87,6 +87,7 @@ def test_build_report_renders_everything(tmp_path):
                     "## 3. Rankings", "## 4. Flips against the noise floor",
                     "## 5. Did calibration transfer"]:
         assert heading in doc, f"missing section: {heading}"
+# improved
 
     # The noise floor must appear beside every flip rate -- a flip rate on its
     # own is not interpretable.
