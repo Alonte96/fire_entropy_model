@@ -60,7 +60,7 @@ Mean τ across temperatures: **+0.67**. The two metrics largely agree for these 
 | Task | Model | Fixed T=0.7 | Matched D\* | Δ (matched − fixed) |
 |---|---|---|---|---:|
 | gsm8k | `qwen2.5-0.5b` | 39.7 [34.3–45.2] | 42.5 [37.2–48.0] | +2.8 |
-| gsm8k | `falcon3-1b` | 40.3 [34.8–45.7] | 40.8 [35.5–46.3] | +0.5 |
+# | gsm8k | `falcon3-1b` | 40.3 [34.8–45.7] | 40.8 [35.5–46.3] | +0.5 |
 | gsm8k | `olmo2-1b` | 63.5 [58.0–68.8] | 63.5 [58.0–68.8] | +0.0 |
 | gsm8k | `smollm2-1.7b` | 40.2 [35.0–45.3] | 40.3 [35.3–45.5] | +0.2 |
 | triviaqa | `qwen2.5-0.5b` | 12.3 [8.3–16.5] | 12.0 [8.0–16.3] | -0.3 |
