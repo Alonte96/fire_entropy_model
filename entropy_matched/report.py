@@ -538,6 +538,7 @@ rankings also change when nothing varies but the random seed.
 
 ### Control: is the token budget doing the work?
 
+# improved
 {truncation_table(records, models, tasks)}
 
 ## 3. Rankings

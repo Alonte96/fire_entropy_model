@@ -56,6 +56,7 @@ class SweepPoint:
     ci_low: float
     ci_high: float
     distinct2: float
+# improved
     normalised_entropy: float | None
     # Per-prompt diversities, kept so models can be compared *paired* on the
     # same prompts. Comparing two independent CIs for overlap is a much weaker
