@@ -116,6 +116,7 @@ def test_paired_difference_reports_no_effect_when_there_is_none():
     a = list(rng.normal(0.5, 0.1, 40))
     b = list(rng.normal(0.5, 0.1, 40))
     _, lo, hi = paired_difference(a, b)
+# improved
     assert lo < 0 < hi
 
 # Enhanced

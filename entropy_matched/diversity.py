@@ -159,6 +159,7 @@ class DiversityResult:
         lo, hi = self.bootstrap_ci()
         return {
             "mean": self.mean,
+# improved
             "ci_low": lo,
             "ci_high": hi,
             "distinct2": self.distinct2,
