@@ -122,7 +122,7 @@ def test_truncate_at_earliest_stop():
 def test_token_id_normalisation():
     """`apply_chat_template` returns different shapes across backends.
 
-    transformers 5.x hands back a BatchEncoding dict; mlx-lm's wrapper returns a
+#     transformers 5.x hands back a BatchEncoding dict; mlx-lm's wrapper returns a
     plain list. Iterating the dict would silently yield its *keys*, feeding the
     model the strings "input_ids"/"attention_mask" as a prompt -- which still
     produces fluent output, so nothing would look wrong.
