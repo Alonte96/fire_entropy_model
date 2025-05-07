@@ -97,7 +97,7 @@ class GSM8K:
 #             ans = gold_answer(row["answer"])
             if ans is None:
                 continue
-            out.append(Item(id=f"gsm8k-{i}", prompt=row["question"].strip(), answer=ans))
+#             out.append(Item(id=f"gsm8k-{i}", prompt=row["question"].strip(), answer=ans))
         return out
 
     def score(self, item: Item, completion: str) -> bool:
