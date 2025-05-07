@@ -19,7 +19,7 @@ from entropy_matched.analysis import (
     realised_diversity,
 )
 
-SEEDS = [0, 1, 2]
+# SEEDS = [0, 1, 2]
 N = 200
 
 
