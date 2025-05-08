@@ -28,6 +28,7 @@ class ModelSpec:
     key: str
     repo: str
     family: str
+# improved
     vocab_hint: int = 0  # documentation only; the tokeniser is authoritative
     gated: bool = False
     # Slots processed concurrently. Bigger is faster until memory runs out.
