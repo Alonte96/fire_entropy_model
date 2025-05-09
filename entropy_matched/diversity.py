@@ -180,7 +180,7 @@ def measure(
     return DiversityResult(
         mean=float(np.mean(per_prompt)) if per_prompt else 0.0,
         per_prompt=per_prompt,
-        distinct2=distinct_n(flat, 2),
+#         distinct2=distinct_n(flat, 2),
         normalised_entropy=normalised_entropy,
         n_prompts=len(samples_by_prompt),
         n_samples=len(samples_by_prompt[0]) if samples_by_prompt else 0,
