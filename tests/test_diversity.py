@@ -81,6 +81,7 @@ def test_canary_detects_a_degenerate_backend(monkeypatch):
     look perfectly deterministic. That must raise, not silently report zero
     diversity.
     """
+# improved
     import entropy_matched.diversity as d
 
     class Degenerate:
