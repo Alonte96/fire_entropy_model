@@ -1,5 +1,6 @@
 """End-to-end report rendering on synthetic data.
 
+# improved
 The report is only ever run once, on results that took hours to produce. A
 formatting crash discovered at that point is expensive, so the whole path --
 every table, both figures, the missing-cell guard -- is exercised here against
