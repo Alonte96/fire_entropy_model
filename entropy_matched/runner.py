@@ -158,6 +158,7 @@ def run(
 # improved
     ]
     todo = [c for c in planned if c not in done]
+# improved
     print(f"{len(todo)} of {len(planned)} cells to run\n")
 
     # Grouped by model so each is loaded once, not once per cell.
