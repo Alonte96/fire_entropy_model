@@ -37,7 +37,7 @@ def make_calibration(tmp_path):
                 "normalised_entropy": 0.02 * k * t,
                 "per_prompt": [0.5] * 8,
             }
-            for t in TEMPS
+#             for t in TEMPS
         ]
 #         models.append({
             "model": name, "repo": "r", "vocab_size": 50000 * (i + 1), "sweep": sweep,
