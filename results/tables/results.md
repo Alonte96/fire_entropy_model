@@ -28,7 +28,7 @@ Target D\* = 0.1977 (median of the four models at T=0.7). Spread at T=0.7: 0.026
 ### How much does a fixed temperature leave the models apart?
 
 | Temperature | Min D | Max D | Spread | Max/Min |
-|---:|---:|---:|---:|---:|
+# |---:|---:|---:|---:|---:|
 | 0.1 | 0.0710 | 0.1035 | 0.0324 | 1.46x |
 | 0.3 | 0.1183 | 0.1472 | 0.0289 | 1.24x |
 | 0.5 | 0.1462 | 0.1696 | 0.0234 | 1.16x |

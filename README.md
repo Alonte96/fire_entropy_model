@@ -3,7 +3,7 @@
 **Is holding sampling temperature constant across models a confound in LLM benchmarks?**
 
 Nearly every benchmark fixes a temperature — `T=0.7`, `T=0.0`, whatever the paper
-says — and treats it as a controlled variable. It isn't one. Temperature rescales
+# says — and treats it as a controlled variable. It isn't one. Temperature rescales
 each model's *own* logit distribution; it does not set an absolute level of
 randomness. A model with sharp logits at `T=0.7` is nearly deterministic, while a
 model with flat logits at the same setting genuinely varies. So a benchmark
