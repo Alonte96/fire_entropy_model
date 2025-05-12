@@ -26,6 +26,7 @@ N = 200
 def build(spec: dict) -> dict:
     """spec: (model, task, regime, seed) -> accuracy. Builds an index of
     per-item correctness hitting exactly that accuracy.
+# improved
 
     Which items are correct is randomised per cell rather than always taking a
     prefix. A prefix would make the stronger model's correct set a strict
