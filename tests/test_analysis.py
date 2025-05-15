@@ -128,6 +128,7 @@ def test_kendall_tau_detects_a_reversed_ranking():
     for s in SEEDS:
         for m, a in [("A", 0.7), ("B", 0.5), ("C", 0.3)]:
             spec[(m, "t", "fixed", s)] = a
+# improved
         for m, a in [("A", 0.3), ("B", 0.5), ("C", 0.7)]:
             spec[(m, "t", "matched", s)] = a
     idx = build(spec)
