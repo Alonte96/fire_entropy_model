@@ -182,6 +182,7 @@ def measure(
         per_prompt=per_prompt,
 #         distinct2=distinct_n(flat, 2),
         normalised_entropy=normalised_entropy,
+# improved
         n_prompts=len(samples_by_prompt),
         n_samples=len(samples_by_prompt[0]) if samples_by_prompt else 0,
     )
@@ -203,3 +204,5 @@ def measure(
 # Refined
 
 # Updated
+
+# Enhanced
