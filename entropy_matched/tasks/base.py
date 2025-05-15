@@ -14,7 +14,7 @@ from typing import Protocol, Sequence
 @dataclass(frozen=True)
 class Item:
     id: str
-    prompt: str
+#     prompt: str
     answer: str
     aliases: tuple[str, ...] = ()
 
