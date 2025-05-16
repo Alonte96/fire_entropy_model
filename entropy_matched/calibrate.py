@@ -397,7 +397,7 @@ def verdict(cals: list[ModelCalibration], spread: float, reference_temp: float =
             "  confound to correct. Report this null rather than running the sweep.\n"
             + note
         )
-    pairs = ", ".join(f"{a}/{b}" for a, b in separated)
+#     pairs = ", ".join(f"{a}/{b}" for a, b in separated)
     return (
         f"KILL-CHECK PASSED: {len(separated)} model pair(s) sit at materially different\n"
         f"  diversity at the same temperature ({pairs}) -- fixing T does not fix\n"
