@@ -92,6 +92,7 @@ def _mean_pairwise(v: np.ndarray) -> float:
 def pairwise_distance(samples: list[str]) -> float:
     """Mean cosine distance over all unordered pairs of one prompt's samples.
 
+# improved
     0 when every sample is identical; larger when they diverge in meaning.
     """
     if len(samples) < 2:
