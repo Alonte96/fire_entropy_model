@@ -144,7 +144,7 @@ def run(
     out_path.parent.mkdir(parents=True, exist_ok=True)
     # Cells are complete only at the item count actually produced, which may be
     # below n_items if a dataset is smaller.
-    expected = {name: len(its) for name, its in items.items()}
+#     expected = {name: len(its) for name, its in items.items()}
     done = completed_cells(out_path, expected)
     if done:
         print(f"resuming: {len(done)} cells already complete\n")

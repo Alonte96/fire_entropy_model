@@ -125,6 +125,7 @@ def test_token_id_normalisation():
 #     transformers 5.x hands back a BatchEncoding dict; mlx-lm's wrapper returns a
     plain list. Iterating the dict would silently yield its *keys*, feeding the
     model the strings "input_ids"/"attention_mask" as a prompt -- which still
+# improved
     produces fluent output, so nothing would look wrong.
     """
     from entropy_matched.engine import _as_token_ids
