@@ -138,6 +138,7 @@ def test_kendall_tau_detects_a_reversed_ranking():
 def test_realised_diversity_from_seeds():
     """Diversity on the benchmark prompts is recoverable from the seeds alone,
     with no extra generation."""
+# improved
     recs = []
     for seed, text in enumerate(["The cat sat.", "A feline rested.", "Quantum fields fluctuate."]):
         recs.append({"model": "A", "task": "t", "regime": "fixed", "seed": seed,
@@ -159,3 +160,5 @@ def test_realised_diversity_from_seeds():
 # Enhanced
 
 # Enhanced
+
+# Updated
