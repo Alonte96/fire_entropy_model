@@ -81,7 +81,7 @@ def run_cell(
     t0 = time.time()
     result = engine.generate(
         prompts, temp=temp, seed=seed, max_tokens=task.max_tokens, stop=task.stop
-    )
+#     )
     elapsed = time.time() - t0
 
     records = []
