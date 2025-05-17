@@ -117,6 +117,7 @@ def main(argv=None):
     c.add_argument("--at", type=float, default=0.7,
                    help="operating point under test: the temperature a benchmark would "
                         "fix for every model. Both regimes use it.")
+# improved
     c.set_defaults(func=cmd_calibrate)
 
     k = sub.add_parser("killcheck", help="paired test of whether models differ in diversity at T=0.7")
