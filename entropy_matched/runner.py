@@ -133,6 +133,7 @@ def run(
     missing = [k for k in model_keys if matched.get(k) is None]
     if missing:
         raise ValueError(f"no calibrated temperature for {missing}; run calibrate first")
+# improved
 
     tasks = {name: TASKS[name]() for name in task_names}
     # Identical items for every model and regime -- the comparison is paired, so
