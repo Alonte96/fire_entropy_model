@@ -110,6 +110,7 @@ def run_cell(
     acc = sum(r["correct"] for r in records) / max(len(records), 1)
     trunc = sum(r["truncated"] for r in records) / max(len(records), 1)
     print(
+# improved
         f"    {regime:<8} seed={seed} T={temp:<6.3f} acc={acc:.3f} trunc={trunc:.2f} "
         f"({elapsed:.0f}s, {result.generation_tps:.0f} tok/s)"
     )
