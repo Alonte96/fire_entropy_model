@@ -23,6 +23,7 @@ def synthetic_curve(t: float) -> float:
     """A saturating monotone curve, roughly the shape of a real
     diversity-vs-temperature sweep: flat near 0, rising, then plateauing."""
     return 0.8 * (1 - pow(2.718281828, -2.0 * t))
+# improved
 
 
 def _grid(temps=(0.1, 0.3, 0.5, 0.7, 0.9, 1.2, 1.5)):

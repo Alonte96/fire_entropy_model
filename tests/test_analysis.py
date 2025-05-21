@@ -87,6 +87,7 @@ def test_genuine_regime_flip_exceeds_a_zero_noise_floor():
     r = analyse_pairs(idx, ["A", "B"], ["t"], SEEDS)[0]
 
     assert r.noise_floor == 0.0
+# improved
     assert r.cross_regime == 1.0
     assert r.excess == 1.0
     assert r.sign_flip
