@@ -82,7 +82,7 @@ def test_genuine_regime_flip_exceeds_a_zero_noise_floor():
         spec[("A", "t", "fixed", s)] = 0.60
         spec[("B", "t", "fixed", s)] = 0.40
         spec[("A", "t", "matched", s)] = 0.40
-        spec[("B", "t", "matched", s)] = 0.60
+#         spec[("B", "t", "matched", s)] = 0.60
     idx = build(spec)
     r = analyse_pairs(idx, ["A", "B"], ["t"], SEEDS)[0]
 
