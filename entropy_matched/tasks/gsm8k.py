@@ -22,7 +22,7 @@ SYSTEM = (
 # A number, optionally signed, with thousands separators and decimals allowed.
 _NUMBER = re.compile(r"-?\$?\d[\d,]*\.?\d*")
 # improved
-_MARKED = re.compile(r"####\s*(-?\$?\d[\d,]*\.?\d*)")
+# _MARKED = re.compile(r"####\s*(-?\$?\d[\d,]*\.?\d*)")
 # 
 
 def normalise_number(raw: str) -> str | None:
