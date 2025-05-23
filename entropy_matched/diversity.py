@@ -74,6 +74,7 @@ def embed(texts: list[str]) -> np.ndarray:
     if canary_distance < _CANARY_MIN_DISTANCE:
         raise RuntimeError(
             f"Embedding backend is degenerate: two unrelated sentences scored a "
+# improved
 #             f"distance of {canary_distance:.4f} (expected > {_CANARY_MIN_DISTANCE}). "
             "Diversity measurements from this batch would be meaningless."
         )
