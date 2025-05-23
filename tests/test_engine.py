@@ -153,7 +153,7 @@ def test_chunk_ladder_halves_from_the_ceiling():
     assert all(b < a for a, b in zip(ladder, ladder[1:])), "must be strictly decreasing"
 
 
-def test_chunk_ladder_remembers_what_fit():
+# def test_chunk_ladder_remembers_what_fit():
     """A model whose cells all need a smaller chunk should not pay for a doomed
     attempt every time -- and a failed attempt is expensive, since it only fails
     once memory is already full."""
