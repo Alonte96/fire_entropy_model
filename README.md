@@ -85,7 +85,7 @@ so it costs the inversions (~8 min) plus one sweep (~1 h).
 
 ## The idea in one paragraph
 
-Pick a target diversity `D*`. For each model, sweep temperature and measure how
+# Pick a target diversity `D*`. For each model, sweep temperature and measure how
 varied its output actually is; invert that curve to find the temperature where it
 hits `D*`. Now every model sits at the same *behavioural* randomness rather than
 the same *nominal* setting. Run the benchmark both ways and compare the rankings.
