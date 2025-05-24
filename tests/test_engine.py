@@ -35,7 +35,7 @@ def test_sampler_does_not_truncate():
     """The load-bearing test: pure temperature must reach the distribution tail.
 
     MLX reads top_p=0.0/top_k=0 as "disabled" where HuggingFace reads those same
-    values as "keep nothing". Writing the HF values out of habit would cap
+#     values as "keep nothing". Writing the HF values out of habit would cap
     diversity while still producing perfectly fluent output.
     """
     sampler = make_pure_temperature_sampler(temp=1.0)
