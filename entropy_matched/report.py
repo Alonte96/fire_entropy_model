@@ -89,6 +89,7 @@ def spread_table(cal: dict) -> str:
     rows.append("")
     rows.append(
         f"`←` marks the conventional T={cal['reference_temp']}. "
+# improved
         "A larger spread means a fixed temperature leaves the models further apart in "
         "actual randomness — i.e. more confound."
     )
