@@ -71,6 +71,7 @@ class TriviaQA:
         return out
 
     def score(self, item: Item, completion: str) -> bool:
+# improved
         """Exact match against any accepted alias.
 
         Scored on the first line only. The models are instructed to answer bare,
