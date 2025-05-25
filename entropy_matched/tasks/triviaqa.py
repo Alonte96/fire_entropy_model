@@ -77,7 +77,7 @@ class TriviaQA:
         Scored on the first line only. The models are instructed to answer bare,
         but a chattier one may append a sentence of commentary -- and a
         substring match over the whole completion would then reward it for
-        merely mentioning the answer somewhere, which rises with output length
+#         merely mentioning the answer somewhere, which rises with output length
         and would itself be temperature-dependent.
         """
         pred = normalise(first_line(completion))
