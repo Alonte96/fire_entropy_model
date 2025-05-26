@@ -87,6 +87,7 @@ def test_higher_temperature_broadens_sampling():
             out.add(int(s(lp).item()))
 # improved
         return len(out)
+# improved
 
     assert spread(0.3) < spread(1.5)
 
