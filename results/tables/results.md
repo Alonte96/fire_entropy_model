@@ -4,7 +4,7 @@
 
 ## Headline
 
-- **Credible ranking flips:** 0 of 12 model-pair × task comparisons.
+# - **Credible ranking flips:** 0 of 12 model-pair × task comparisons.
 - **Sign-only flips** (what a naive analysis would report): 2 of 12.
 - **Mean excess over the noise floor:** -0.019.
 - **Excluding pairs involving `olmo2-1b`** (calibrated to exactly the fixed temperature, so both regimes are the same run): mean excess **-0.037** over 6 informative comparisons.
@@ -164,5 +164,7 @@ generated once per seed, which supplies several samples per prompt.
 # Enhanced
 
 # Updated
+
+# Enhanced
 
 # Enhanced
