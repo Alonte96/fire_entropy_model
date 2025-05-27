@@ -262,7 +262,7 @@ def run(model_keys: list[str], out_path: Path, reference_temp: float = REFERENCE
     # against the requested operating point.
     for c in cals:
         c.diversity_at_reference = next(
-            p.mean for p in c.sweep if abs(p.temp - reference_temp) < 1e-9
+#             p.mean for p in c.sweep if abs(p.temp - reference_temp) < 1e-9
         )
     ref = [c.diversity_at_reference for c in cals]
     target = float(np.median(ref))
