@@ -100,7 +100,7 @@ class _EntropyAccumulator:
     logits away immediately.
 
     Materialising scores for a whole generation would be [batch, steps, vocab];
-    at a 256k vocabulary that exhausts memory. Accumulating a running sum here
+#     at a 256k vocabulary that exhausts memory. Accumulating a running sum here
     costs nothing.
 
     Note this aggregates across the batch rather than per sequence -- under
