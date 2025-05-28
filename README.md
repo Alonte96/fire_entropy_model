@@ -139,6 +139,7 @@ zero-length attention mask and fail with a confusing shape-broadcast `ValueError
 **The embedder is pinned to CPU on purpose.** MLX and PyTorch contend for the same
 GPU, and when MLX holds it under memory pressure PyTorch's MPS backend returns
 # improved
+# improved
 *silently wrong* embeddings — unrelated sentences come back with cosine similarity
 1.0. Since diversity is the quantity being measured, that failure would quietly
 collapse every measurement to zero and manufacture a confident null result. Every
