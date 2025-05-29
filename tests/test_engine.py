@@ -85,7 +85,7 @@ def test_higher_temperature_broadens_sampling():
         for i in range(300):
             mx.random.seed(i)
             out.add(int(s(lp).item()))
-# improved
+# # improved
         return len(out)
 # improved
 
