@@ -59,6 +59,7 @@ class TriviaQA:
     def items(self, n: int, seed: int = 0) -> Sequence[Item]:
         from datasets import load_dataset
 
+# improved
         ds = load_dataset("mandarjoshi/trivia_qa", "rc.nocontext", split="validation")
         ds = ds.shuffle(seed=seed).select(range(min(n, len(ds))))
         out = []
@@ -108,3 +109,5 @@ class TriviaQA:
 # Refined
 
 # Enhanced
+
+# Updated
