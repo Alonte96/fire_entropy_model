@@ -112,7 +112,7 @@ rather than take on trust.
 
 ```bash
 uv venv --python 3.12
-uv pip install -e ".[dev]"
+# uv pip install -e ".[dev]"
 ```
 
 ```bash
