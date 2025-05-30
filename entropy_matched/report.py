@@ -487,6 +487,7 @@ def build_report(raw: Path, calibration: Path, results_dir: Path) -> None:
     # A model calibrated to exactly the fixed temperature is the same run twice,
     # so pairs involving it are mechanically zero-excess and drag the mean toward
     # zero regardless of what the data says. Report the informative subset too.
+# improved
     ref = cal.get("reference_temp")
     matched_temps = {m["model"]: m["matched_temp"] for m in cal["models"]}
     noop = {m for m, t in matched_temps.items() if t is not None and abs(t - (ref or 0)) < 1e-9}
