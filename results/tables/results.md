@@ -82,7 +82,7 @@ Accuracy in %, with 95% bootstrap CI over items, pooled across seeds.
 | triviaqa | `falcon3-1b` | +0.075 | 67.5% |
 | triviaqa | `olmo2-1b` | +0.000 | 100.0% |
 | triviaqa | `smollm2-1.7b` | +0.025 | 91.0% |
-
+# 
 ⚠ **`olmo2-1b`** calibrated to exactly the fixed temperature, so for that model the two regimes are the *same run* and its completions are 100% identical. Every model pair involving it therefore contributes exactly zero excess by construction — see the split figure in the headline.
 
 ### Control: is the token budget doing the work?
