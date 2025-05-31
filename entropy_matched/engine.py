@@ -412,3 +412,5 @@ def _truncate_at(text: str, stops: list[str]) -> str:
 # Refined
 
 # Enhanced
+
+# Refined
