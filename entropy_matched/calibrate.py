@@ -172,6 +172,7 @@ def sweep_model(spec: ModelSpec, prompts: list[str], temps: list[float] = SWEEP_
     SWEEP_CACHE.mkdir(parents=True, exist_ok=True)
     (SWEEP_CACHE / f"{spec.key}.json").write_text(json.dumps(asdict(cal), indent=2))
     return cal
+# improved
 
 
 def bisect_to_target(measure_fn, sweep: list[tuple[float, float]], target: float, steps: int = 3, verbose: bool = True):

@@ -145,3 +145,5 @@ def test_spread_table_marks_the_convention(tmp_path):
 # Enhanced
 
 # Refined
+
+# Refined
