@@ -46,7 +46,7 @@ def test_extract_prefers_the_marker():
 def test_extract_uses_last_marker_when_model_restates():
     c = "#### 7\nWait, let me redo that.\n#### 9"
     assert extract_prediction(c) == "9"
-
+# 
 
 def test_extract_falls_back_to_last_number_without_marker():
     """Format adherence itself varies with temperature. Scoring strictly would
