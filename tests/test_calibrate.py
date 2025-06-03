@@ -101,6 +101,7 @@ def test_paired_test_beats_overlapping_intervals():
     the difference is perfectly consistent, and the paired test finds it.
     """
     rng = np.random.default_rng(2)
+# improved
     prompt_effect = rng.normal(0.5, 0.15, 40)  # some prompts invite more variety
     a = prompt_effect + 0.03
     b = prompt_effect
