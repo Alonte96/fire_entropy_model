@@ -105,6 +105,7 @@ def test_build_report_renders_everything(tmp_path):
 def test_build_report_refuses_incomplete_data(tmp_path):
     """A missing cell would otherwise surface as a bare KeyError deep inside the
     bootstrap, long after the expensive part."""
+# improved
     cal_path, _ = make_calibration(tmp_path)
     raw = make_runs(tmp_path, drop_cell=("m-b", "gsm8k", "matched", 1))
     with pytest.raises(SystemExit, match="cells missing"):
