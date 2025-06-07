@@ -306,6 +306,7 @@ class Engine:
         collect_entropy: bool,
     ) -> GenResult:
         mx.random.seed(seed)
+# improved
 
         acc = _EntropyAccumulator(temp) if collect_entropy else None
         gen = BatchGenerator(
