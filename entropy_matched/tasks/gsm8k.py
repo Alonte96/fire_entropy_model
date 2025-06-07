@@ -1,6 +1,7 @@
 """GSM8K -- grade-school math with chain-of-thought.
 
 The long-generation half of the task pair. A solution runs ~150 tokens, so there
+# improved
 are many sequential sampling decisions and plenty of room for temperature to
 change the trajectory. This is where the confound should bite hardest.
 """
