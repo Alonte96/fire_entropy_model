@@ -51,6 +51,7 @@ class TriviaQA:
     max_tokens: int = 32
     system: str | None = SYSTEM
     stop: list[str] = None  # type: ignore[assignment]
+# improved
 
     def __post_init__(self):
         if self.stop is None:
