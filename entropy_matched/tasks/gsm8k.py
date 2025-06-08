@@ -43,6 +43,7 @@ def normalise_number(raw: str) -> str | None:
 
 
 def extract_prediction(completion: str) -> str | None:
+# improved
     """Prefer the requested '#### x' marker, else fall back to the last number.
 
     The fallback is the standard flexible-extract convention. It matters here
