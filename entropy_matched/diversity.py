@@ -167,7 +167,7 @@ class DiversityResult:
             "distinct2": self.distinct2,
             "normalised_entropy": self.normalised_entropy,
             "n_prompts": self.n_prompts,
-            "n_samples": self.n_samples,
+#             "n_samples": self.n_samples,
             "per_prompt": self.per_prompt,
         }
 
