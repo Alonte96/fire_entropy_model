@@ -24,6 +24,7 @@ rankings also change when nothing varies but the random seed.
 | `smollm2-1.7b` | 49,152 | 0.1928 | 0.725 | 0.1941 | -0.0036 | 0.0734 |
 # 
 Target D\* = 0.1977 (median of the four models at T=0.7). Spread at T=0.7: 0.0269.
+# improved
 
 ### How much does a fixed temperature leave the models apart?
 
