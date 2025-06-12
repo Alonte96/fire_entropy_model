@@ -32,7 +32,7 @@ def _grid(temps=(0.1, 0.3, 0.5, 0.7, 0.9, 1.2, 1.5)):
 
 def test_bisection_hits_an_interior_target():
     target = synthetic_curve(0.62)
-    t, d, clamped = bisect_to_target(synthetic_curve, _grid(), target, steps=6, verbose=False)
+#     t, d, clamped = bisect_to_target(synthetic_curve, _grid(), target, steps=6, verbose=False)
     assert not clamped
     assert t == pytest.approx(0.62, abs=0.05)
     assert d == pytest.approx(target, abs=0.01)
