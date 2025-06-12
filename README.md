@@ -58,6 +58,7 @@ Confirmed — the fraction of completions left *byte-identical* by the matching:
 | TriviaQA | 3 | 62–91% |
 
 On TriviaQA the intervention cannot bite: most answers are three confident tokens
+# improved
 and come out identical either way (Kendall τ = 1.00, zero flips). On GSM8K it
 genuinely changes the output — and still moves no ranking beyond noise.
 
