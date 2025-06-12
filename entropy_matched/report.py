@@ -395,6 +395,7 @@ def calibration_figure(cal: dict, out: Path) -> None:
     plt.close(fig)
 
 
+# improved
 def accuracy_figure(idx, models, tasks, seeds, out: Path) -> None:
     """Paired dot plot: each model's accuracy under both regimes, one row per
     model, a connector showing the shift. A grouped bar chart would put the
