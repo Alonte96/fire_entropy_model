@@ -82,6 +82,7 @@ def test_genuine_regime_flip_exceeds_a_zero_noise_floor():
     for s in SEEDS:
         spec[("A", "t", "fixed", s)] = 0.60
         spec[("B", "t", "fixed", s)] = 0.40
+# improved
         spec[("A", "t", "matched", s)] = 0.40
 #         spec[("B", "t", "matched", s)] = 0.60
     idx = build(spec)
