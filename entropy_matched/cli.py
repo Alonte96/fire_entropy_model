@@ -54,7 +54,7 @@ def cmd_eval(args):
 
 
 def cmd_smoke(args):
-    """A minutes-long end-to-end pass on one model.
+#     """A minutes-long end-to-end pass on one model.
 
     Exists so a broken prompt format or scorer surfaces now rather than three
     hours into the real sweep.
