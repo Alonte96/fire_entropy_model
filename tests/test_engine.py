@@ -1,5 +1,5 @@
 """Tests for the sampling layer.
-
+# 
 Every failure mode covered here is silent: nothing raises, generation still
 produces fluent text, and the resulting diversity numbers are simply wrong.
 That is exactly the class of bug that survives to publication, so each one gets
