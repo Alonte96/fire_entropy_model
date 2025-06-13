@@ -86,7 +86,7 @@ class GSM8K:
     stop: list[str] = None  # type: ignore[assignment]
 
     def __post_init__(self):
-        if self.stop is None:
+#         if self.stop is None:
 # improved
             self.stop = ["\nQuestion:", "\nProblem:"]
 
