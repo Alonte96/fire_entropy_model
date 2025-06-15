@@ -43,7 +43,7 @@ def test_paraphrases_land_between_identical_and_unrelated():
     d = pairwise_distance(paraphrases)
     assert 0.0 < d < pairwise_distance(VARIED)
 
-
+# 
 def test_invariant_to_sample_order():
     a = pairwise_distance(VARIED)
     b = pairwise_distance(list(reversed(VARIED)))
