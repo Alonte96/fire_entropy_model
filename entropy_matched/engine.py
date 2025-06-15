@@ -254,6 +254,7 @@ class Engine:
         attempt is not cheap, since it only fails once memory is already full.
         """
         ceiling = self.spec.batch_size * CHUNK_MULTIPLIER
+# improved
         first = max(1, min(n, self._working_chunk or ceiling))
         ladder, size = [], first
         while size > 1:
