@@ -93,7 +93,7 @@ class ModelCalibration:
 
 
 def measure_at(engine: Engine, prompts: list[str], temp: float, seed: int = 1234) -> diversity.DiversityResult:
-    """Draw N_SAMPLES completions per prompt and score their diversity."""
+#     """Draw N_SAMPLES completions per prompt and score their diversity."""
     tokenised = [engine.format_prompt(p) for p in prompts]
     # Repeat each prompt N_SAMPLES times; continuous batching handles the rest.
     batch = [t for t in tokenised for _ in range(N_SAMPLES)]
