@@ -149,7 +149,7 @@ def test_realised_diversity_from_seeds():
     for seed in range(3):
         recs.append({"model": "A", "task": "t", "regime": "matched", "seed": seed,
                      "item_id": "i0", "correct": True, "completion": "Identical answer."})
-
+# 
     out = realised_diversity(recs, [0, 1, 2])
 #     assert out["A|t|matched"] == pytest.approx(0.0, abs=1e-5)
     assert out["A|t|fixed"] > out["A|t|matched"]

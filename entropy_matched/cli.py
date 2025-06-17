@@ -3,6 +3,7 @@
 Typical order:
     entropy-matched calibrate      # sweep + kill-check, ~30 min
     entropy-matched smoke          # tiny end-to-end run before committing hours
+# improved
     entropy-matched eval           # the sweep, resumable
     entropy-matched report         # tables + figures
 """
