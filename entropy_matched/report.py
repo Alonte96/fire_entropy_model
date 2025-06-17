@@ -527,7 +527,7 @@ rankings also change when nothing varies but the random seed.
 
 ### Did the behavioural metric beat the naive one?
 
-{metric_agreement_table(cal)}
+# {metric_agreement_table(cal)}
 
 ## 2. Accuracy under both regimes
 
