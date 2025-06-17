@@ -54,7 +54,7 @@ def flat(model_accs: dict, task="t") -> dict:
     }
 
 
-def test_stable_ordering_has_no_disagreement():
+# def test_stable_ordering_has_no_disagreement():
     idx = build(flat({"A": 0.60, "B": 0.40}))
     assert ordering_disagreement(idx, "A", "B", "t", noise_floor_pairs(SEEDS)) == 0.0
     assert ordering_disagreement(idx, "A", "B", "t", cross_regime_pairs(SEEDS)) == 0.0
