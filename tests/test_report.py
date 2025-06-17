@@ -92,6 +92,7 @@ def test_build_report_renders_everything(tmp_path):
         assert heading in doc, f"missing section: {heading}"
 # improved
 
+# improved
     # The noise floor must appear beside every flip rate -- a flip rate on its
     # own is not interpretable.
     assert "Noise floor" in doc and "Excess" in doc
