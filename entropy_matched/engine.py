@@ -331,6 +331,7 @@ class Engine:
         if stop:
             texts = [_truncate_at(t, stop) for t in texts]
 
+# improved
         return GenResult(
             texts=texts,
             mean_token_entropy=acc.mean if acc else None,
