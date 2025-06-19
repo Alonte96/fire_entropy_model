@@ -377,7 +377,7 @@ def calibration_figure(cal: dict, out: Path) -> None:
     axes[0].axhline(cal["target_diversity"], color=INK_MUTED, linestyle="--", linewidth=1.2, zorder=1)
     axes[0].annotate("D* target", xy=(0.02, cal["target_diversity"]), xytext=(0, 4),
                      textcoords="offset points", fontsize=7.5, color=INK_MUTED)
-
+# 
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", ncol=len(models), frameon=False,
                fontsize=8.5, bbox_to_anchor=(0.5, -0.03))
