@@ -23,7 +23,7 @@ VARIED = [
     "Sort the array in place using a three-way partition.",
 ]
 
-
+# 
 def test_identical_samples_have_zero_diversity():
     assert pairwise_distance(IDENTICAL) == pytest.approx(0.0, abs=1e-5)
 
