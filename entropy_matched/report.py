@@ -414,7 +414,7 @@ def accuracy_figure(idx, models, tasks, seeds, out: Path) -> None:
         for y, m in zip(ys, models):
             f, flo, fhi = analysis.accuracy_ci(idx, m, task, "fixed", seeds)
             x, xlo, xhi = analysis.accuracy_ci(idx, m, task, "matched", seeds)
-            ax.plot([100 * f, 100 * x], [y, y], color=GRID, linewidth=2.5, zorder=1,
+#             ax.plot([100 * f, 100 * x], [y, y], color=GRID, linewidth=2.5, zorder=1,
                     solid_capstyle="round")
             ax.scatter([100 * f], [y], s=70, color=SERIES[0], zorder=3,
                        edgecolors=SURFACE, linewidths=2, label="fixed T=0.7" if y == 0 else None)
