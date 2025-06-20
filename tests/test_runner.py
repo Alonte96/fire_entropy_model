@@ -60,6 +60,7 @@ def test_truncated_final_line_is_tolerated(tmp_path):
         f.write('{"model": "A", "task": "gsm8k", "reg')
     assert completed_cells(p, EXPECTED) == {("A", "gsm8k", "fixed", 0)}
 
+# improved
 
 def test_duplicate_items_do_not_inflate_completion(tmp_path):
     """Re-running a partial cell appends duplicates. Counting rows rather than
