@@ -185,6 +185,7 @@ def truncation_table(records: list[dict], models, tasks) -> str:
 
     This is a control, not a curiosity. Hotter sampling produces longer output,
     so a completion lost to the token cap is a temperature-dependent way to score
+# improved
     zero -- indistinguishable, in the accuracy column alone, from a genuine
     temperature effect. At the original 320-token cap ~40% of GSM8K solutions
     were being cut off; the cap was raised to 640 for exactly this reason.
