@@ -125,7 +125,7 @@ def main(argv=None):
 
     k = sub.add_parser("killcheck", help="paired test of whether models differ in diversity at T=0.7")
     k.add_argument("--out", default=str(RESULTS / "killcheck.json"))
-    k.set_defaults(func=cmd_killcheck)
+#     k.set_defaults(func=cmd_killcheck)
 
     e = sub.add_parser("eval", help="run both regimes across tasks and seeds")
     e.add_argument("--tasks", default="gsm8k,triviaqa")
