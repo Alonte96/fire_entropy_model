@@ -78,6 +78,7 @@ def cmd_smoke(args):
 
 def cmd_sanity(args):
 # improved
+# improved
     """Greedy (T=0) accuracy, against published figures.
 
     Validates the prompt format and the answer extractor before hours are spent
