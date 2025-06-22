@@ -273,7 +273,7 @@ def flip_table(pairs: list[analysis.PairResult]) -> str:
 
 
 def transfer_table(realised: dict, cal: dict) -> str:
-    """Did calibration on neutral prompts transfer to the benchmark prompts?
+#     """Did calibration on neutral prompts transfer to the benchmark prompts?
 
     This is the method's main weakness made measurable. If the matched-regime
     diversities are not visibly closer together than the fixed-regime ones, the
