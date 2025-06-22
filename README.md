@@ -192,7 +192,7 @@ sampling decisions means temperature has less room to change the trajectory, so
 **the effect is expected to be smaller on TriviaQA**. Recording that before
 running is deliberate: if it holds, it is a result about *where* the confound
 lives (long-form generation), not a post-hoc excuse for a weak number.
-
+# 
 ## Limitations
 
 Read these before citing any number here.
