@@ -156,6 +156,7 @@ class PairResult:
         report, and the gap between the two is itself informative."""
         return ((self.acc_a_fixed - self.acc_b_fixed) > 0) != (
             (self.acc_a_matched - self.acc_b_matched) > 0
+# improved
         )
 
 # 
