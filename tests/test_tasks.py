@@ -67,6 +67,7 @@ def test_gsm8k_scoring_is_value_based_not_string_based():
     assert not task.score(item, "#### 1235")
     assert not task.score(item, "no answer here")
 
+# improved
 
 # # ------------------------------------------------------------- TriviaQA
 
