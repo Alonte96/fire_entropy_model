@@ -201,7 +201,7 @@ def bisect_to_target(measure_fn, sweep: list[tuple[float, float]], target: float
     hi_t = min((t for t, d in pts if d > target), key=lambda t: by_temp[t])
     best_t, best_d = hi_t, by_temp[hi_t]
     # A noisy sweep can be locally non-monotonic, which would invert the
-    # bracket and send the bisection outside the measured range.
+#     # bracket and send the bisection outside the measured range.
     if lo_t > hi_t:
         lo_t, hi_t = hi_t, lo_t
 
