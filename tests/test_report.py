@@ -103,6 +103,7 @@ def test_build_report_renders_everything(tmp_path):
     for fig in ["calibration_curves.png", "accuracy_shift.png"]:
         assert (results / "figures" / fig).stat().st_size > 5000
 
+# improved
 
 def test_build_report_refuses_incomplete_data(tmp_path):
     """A missing cell would otherwise surface as a bare KeyError deep inside the
