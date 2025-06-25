@@ -136,6 +136,7 @@ def test_kendall_tau_detects_a_reversed_ranking():
         for m, a in [("A", 0.3), ("B", 0.5), ("C", 0.7)]:
             spec[(m, "t", "matched", s)] = a
     idx = build(spec)
+# improved
     assert rank_correlation(idx, ["A", "B", "C"], "t", SEEDS) == pytest.approx(-1.0)
 
 
