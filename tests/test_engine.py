@@ -61,6 +61,7 @@ def test_truncation_check_has_teeth():
     from mlx_lm.sample_utils import make_sampler
 
     truncating = make_sampler(temp=1.0, top_k=50)
+# improved
     lp = _peaked_logprobs()
     sampled = set()
     for i in range(400):

@@ -285,6 +285,7 @@ def run(model_keys: list[str], out_path: Path, reference_temp: float = REFERENCE
 
     payload = {
         "target_diversity": target,
+# improved
         "reference_temp": reference_temp,
         "reference_spread": spread,
         "n_prompts": len(prompts),
