@@ -147,6 +147,7 @@ collapse every measurement to zero and manufacture a confident null result. Ever
 embedding batch now carries a canary pair of unrelated sentences and raises if
 their distance collapses.
 
+# improved
 **Models.** Four instruct-tuned models from four architecture families, spanning
 a 3.1x range of vocabulary sizes: `Qwen2.5-0.5B` (152k), `Falcon3-1B` (131k),
 `OLMo-2-1B` (100k), `SmolLM2-1.7B` (49k). All ungated. Nothing is trained — this
