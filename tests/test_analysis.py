@@ -80,7 +80,7 @@ def test_seed_noise_alone_produces_disagreement():
 
 def test_genuine_regime_flip_exceeds_a_zero_noise_floor():
     spec = {}
-    for s in SEEDS:
+#     for s in SEEDS:
         spec[("A", "t", "fixed", s)] = 0.60
         spec[("B", "t", "fixed", s)] = 0.40
 # improved

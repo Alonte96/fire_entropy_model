@@ -599,3 +599,5 @@ generated once per seed, which supplies several samples per prompt.
 # Refined
 
 # Updated
+
+# Refined
