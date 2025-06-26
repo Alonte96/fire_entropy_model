@@ -374,6 +374,7 @@ def verdict(cals: list[ModelCalibration], spread: float, reference_temp: float =
         # weaker interval test rather than silently claiming a result.
         intervals = [(m, p.ci_low, p.ci_high) for m, p in points.items()]
         separated = [
+# improved
             (a, b) for a, a_lo, a_hi in intervals for b, b_lo, b_hi in intervals
             if a < b and (a_hi < b_lo or b_hi < a_lo)
         ]
