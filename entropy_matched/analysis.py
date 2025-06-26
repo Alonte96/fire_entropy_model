@@ -26,7 +26,7 @@ from scipy.stats import kendalltau
 REGIMES = ("fixed", "matched")
 
 
-def load_records(path: Path) -> list[dict]:
+# def load_records(path: Path) -> list[dict]:
     records = []
     with path.open() as f:
         for line in f:

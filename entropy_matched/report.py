@@ -71,6 +71,7 @@ def spread_table(cal: dict) -> str:
     strong as this spread. And the spread is not constant: these curves have
     different shapes, so models that nearly coincide at one temperature can
     diverge sharply at another. That makes the answer to "is fixing temperature
+# improved
     a confound?" depend on *which* temperature is fixed, which is worth stating
     plainly rather than burying under a single anchor point.
 
