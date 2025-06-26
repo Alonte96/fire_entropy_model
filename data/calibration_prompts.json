@@ -1,4 +1,5 @@
 {
+# improved
   "description": "Neutral open-ended prompts used to calibrate each model to a matched output diversity. Deliberately drawn from neither GSM8K nor TriviaQA, so calibration never sees the evaluation distribution. Chosen so that all four models are roughly equally competent: the semantic-diversity metric conflates randomness with incoherence, and that confound is worst on prompts where models differ sharply in capability. Short, everyday, open-ended generation keeps them on comparable footing.",
   "prompts": [
     "Describe your ideal weekend in a few sentences.",
