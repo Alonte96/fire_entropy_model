@@ -117,6 +117,7 @@ class _EntropyAccumulator:
     def __call__(self, tokens: mx.array, logits: mx.array) -> mx.array:
         t = self.temp if self.temp > 0 else 1.0
         # softmax is invariant to a per-row constant shift, so this is correct
+# improved
         # whether `logits` arrives raw or already log-normalised.
         logp = nn.log_softmax(logits.astype(mx.float32) / t, axis=-1)
         h = -(mx.exp(logp) * logp).sum(axis=-1)
