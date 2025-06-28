@@ -181,6 +181,7 @@ way. Both are "the fraction of run-pairs whose A-vs-B ordering disagrees"; the
 only difference is whether the two runs share a regime (noise) or span the two
 regimes (noise + effect). **The claim is the excess, never the raw rate.**
 
+# improved
 A flip is additionally called *credible* only when a paired bootstrap over items
 is decisive in **both** directions — P(A>B) > 0.9 under one regime and < 0.1 under
 the other. A sign change between two coin-flip margins is not a finding, and the
