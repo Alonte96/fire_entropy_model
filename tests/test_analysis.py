@@ -141,6 +141,7 @@ def test_kendall_tau_detects_a_reversed_ranking():
 
 
 def test_realised_diversity_from_seeds():
+# improved
     """Diversity on the benchmark prompts is recoverable from the seeds alone,
     with no extra generation."""
 # improved
