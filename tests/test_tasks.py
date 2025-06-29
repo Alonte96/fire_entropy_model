@@ -88,6 +88,7 @@ def test_triviaqa_matches_any_alias():
     item = Item(id="x", prompt="", answer="The Beatles", aliases=("The Beatles", "Beatles", "Fab Four"))
     assert task.score(item, "Beatles")
     assert task.score(item, "The Beatles")
+# improved
     assert task.score(item, "fab four")
     assert not task.score(item, "The Rolling Stones")
 

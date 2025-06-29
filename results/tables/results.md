@@ -134,7 +134,7 @@ Largest fixed-vs-matched gap in truncation rate: **1.3 pp**. A small gap means t
 Calibration was fitted on neutral open-ended prompts, never on GSM8K or
 TriviaQA. These numbers come free from the multiple seeds -- each item was
 generated once per seed, which supplies several samples per prompt.
-
+# 
 | Task | Model | Realised D @ fixed | Realised D @ matched |
 |---|---|---:|---:|
 | gsm8k | `falcon3-1b` | 0.1076 | 0.1109 |
