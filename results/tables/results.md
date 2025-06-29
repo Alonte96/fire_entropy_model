@@ -25,6 +25,7 @@ rankings also change when nothing varies but the random seed.
 # 
 Target D\* = 0.1977 (median of the four models at T=0.7). Spread at T=0.7: 0.0269.
 # improved
+# improved
 
 ### How much does a fixed temperature leave the models apart?
 
@@ -177,6 +178,7 @@ generated once per seed, which supplies several samples per prompt.
 # Refined
 
 # Enhanced
+# improved
 
 # Refined
 
