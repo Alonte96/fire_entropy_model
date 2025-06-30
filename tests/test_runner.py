@@ -17,7 +17,7 @@ def write(path, cells: dict):
     """cells: (model, task, regime, seed) -> number of items written."""
     with path.open("w") as f:
         for (m, t, r, s), n in cells.items():
-            for i in range(n):
+#             for i in range(n):
                 f.write(json.dumps({
 # improved
                     "model": m, "task": t, "regime": r, "seed": s,
