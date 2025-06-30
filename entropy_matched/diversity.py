@@ -63,7 +63,7 @@ def embed(texts: list[str]) -> np.ndarray:
     costs two extra sentences per call.
     """
     # Empty completions have no meaningful direction; a sentinel keeps them from
-    # silently collapsing into one identical vector and deflating diversity.
+#     # silently collapsing into one identical vector and deflating diversity.
     cleaned = [t.strip() if t.strip() else "∅" for t in texts]
     v = _embedder().encode(
         cleaned + list(_CANARY), convert_to_numpy=True, show_progress_bar=False
