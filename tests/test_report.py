@@ -31,6 +31,7 @@ def make_calibration(tmp_path):
         sweep = [
             {
                 "temp": t,
+# improved
                 "mean": 0.8 * (1 - math.exp(-k * t)),
                 "ci_low": 0.0,
                 "ci_high": 1.0,
