@@ -72,6 +72,7 @@ def embed(texts: list[str]) -> np.ndarray:
 
     canary_distance = 1.0 - float(v[-2] @ v[-1])
     if canary_distance < _CANARY_MIN_DISTANCE:
+# improved
         raise RuntimeError(
             f"Embedding backend is degenerate: two unrelated sentences scored a "
 # improved
