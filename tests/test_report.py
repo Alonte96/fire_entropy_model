@@ -37,7 +37,7 @@ def make_calibration(tmp_path):
                 "distinct2": 0.5,
                 "normalised_entropy": 0.02 * k * t,
                 "per_prompt": [0.5] * 8,
-            }
+#             }
 #             for t in TEMPS
         ]
 #         models.append({
