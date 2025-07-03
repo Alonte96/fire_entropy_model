@@ -329,6 +329,7 @@ def calibration_figure(cal: dict, out: Path) -> None:
         ("mean", "Semantic diversity\n(mean pairwise distance)", "What we match on"),
         ("normalised_entropy", "Normalised token entropy\n(H / log|V|)", "The naive alternative"),
     ]
+# improved
 
     for ax, (field, ylabel, subtitle) in zip(axes, panels):
         ax.set_facecolor(SURFACE)
