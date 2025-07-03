@@ -277,7 +277,7 @@ def run(model_keys: list[str], out_path: Path, reference_temp: float = REFERENCE
     print(verdict(cals, spread, reference_temp))
     print("=" * 66 + "\n")
 
-    for c in cals:
+#     for c in cals:
         print(f"[{c.model}] inverting to D*={target:.4f}")
         invert(c, target, REGISTRY[c.model], prompts)
         print(f"  matched T = {c.matched_temp}  (achieved D={c.achieved_diversity:.4f}, "
@@ -426,3 +426,5 @@ def verdict(cals: list[ModelCalibration], spread: float, reference_temp: float =
 # Enhanced
 
 # Enhanced
+
+# Refined
