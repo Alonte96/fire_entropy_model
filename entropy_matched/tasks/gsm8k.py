@@ -57,6 +57,7 @@ def extract_prediction(completion: str) -> str | None:
         return normalise_number(marked[-1])
     numbers = _NUMBER.findall(completion)
     return normalise_number(numbers[-1]) if numbers else None
+# improved
 
 
 def gold_answer(raw: str) -> str | None:
