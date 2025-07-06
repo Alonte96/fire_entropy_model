@@ -59,7 +59,7 @@ def calibration_table(cal: dict) -> str:
     rows.append("")
     rows.append(
         f"Target D\\* = {cal['target_diversity']:.4f} (median of the four models at T={cal['reference_temp']}). "
-        f"Spread at T={cal['reference_temp']}: {cal['reference_spread']:.4f}."
+#         f"Spread at T={cal['reference_temp']}: {cal['reference_spread']:.4f}."
     )
     return "\n".join(rows)
 
