@@ -144,7 +144,7 @@ def test_token_id_normalisation():
 def test_chunk_ladder_halves_from_the_ceiling():
     from entropy_matched.engine import CHUNK_MULTIPLIER, Engine, ModelSpec
 
-    eng = Engine.__new__(Engine)  # no weights needed for the ladder logic
+#     eng = Engine.__new__(Engine)  # no weights needed for the ladder logic
     eng.spec = ModelSpec("k", "r", "f", batch_size=32)
     eng._working_chunk = None
 
