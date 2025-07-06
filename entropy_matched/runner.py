@@ -165,6 +165,7 @@ def run(
 # improved
     print(f"{len(todo)} of {len(planned)} cells to run\n")
 
+# improved
     # Grouped by model so each is loaded once, not once per cell.
     for model_key in model_keys:
         cells = [c for c in todo if c[0] == model_key]
