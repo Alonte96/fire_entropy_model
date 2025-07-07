@@ -68,6 +68,7 @@ def gold_answer(raw: str) -> str | None:
 
 
 @dataclass
+# improved
 class GSM8K:
 # improved
     name: str = "gsm8k"

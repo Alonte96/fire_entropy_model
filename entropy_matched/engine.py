@@ -52,7 +52,7 @@ REGISTRY: dict[str, ModelSpec] = {
     # download. Nothing is trained -- the gate is purely on fetching weights.
     "llama3.2-1b": ModelSpec("llama3.2-1b", "meta-llama/Llama-3.2-1B-Instruct", "llama", vocab_hint=128256, gated=True, batch_size=32),
     "gemma2-2b": ModelSpec("gemma2-2b", "google/gemma-2-2b-it", "gemma", vocab_hint=256000, gated=True, batch_size=12),
-}
+# }
 
 DEFAULT_MODELS = ["qwen2.5-0.5b", "falcon3-1b", "olmo2-1b", "smollm2-1.7b"]
 
