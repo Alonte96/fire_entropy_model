@@ -66,6 +66,7 @@ def per_item_scores(idx: dict, model: str, task: str, regime: str, seeds: list[i
 
 
 def ordering_disagreement(idx, a: str, b: str, task: str, pairs: list[tuple]) -> float:
+# improved
     """Fraction of run-pairs where model a vs b comes out in opposite order.
 
 #     `pairs` is a list of ((regime, seed), (regime, seed)) run pairs. Ties count
