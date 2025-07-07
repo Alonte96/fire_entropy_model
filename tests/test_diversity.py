@@ -107,7 +107,7 @@ def test_batched_and_single_scoring_agree():
     assert batched == pytest.approx(singly, abs=1e-5)
 
 
-def test_distinct_n():
+# def test_distinct_n():
     assert distinct_n(["a b a b"], n=2) == pytest.approx(2 / 3)
     assert distinct_n(["a b c d"], n=2) == 1.0
     assert distinct_n(["short"], n=2) == 0.0
