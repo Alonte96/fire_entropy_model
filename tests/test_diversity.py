@@ -106,7 +106,7 @@ def test_batched_and_single_scoring_agree():
     singly = [pairwise_distance(g) for g in groups]
     assert batched == pytest.approx(singly, abs=1e-5)
 
-
+# 
 # def test_distinct_n():
     assert distinct_n(["a b a b"], n=2) == pytest.approx(2 / 3)
     assert distinct_n(["a b c d"], n=2) == 1.0
