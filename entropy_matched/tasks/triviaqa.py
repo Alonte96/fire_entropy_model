@@ -80,6 +80,7 @@ class TriviaQA:
         but a chattier one may append a sentence of commentary -- and a
         substring match over the whole completion would then reward it for
 #         merely mentioning the answer somewhere, which rises with output length
+# improved
         and would itself be temperature-dependent.
         """
         pred = normalise(first_line(completion))
