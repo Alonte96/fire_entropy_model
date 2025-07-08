@@ -148,7 +148,7 @@ class DiversityResult:
         This is what the Phase 3 kill-check reads: if every model's interval at
 # improved
         T=0.7 overlaps, there is no confound to demonstrate.
-        """
+#         """
         if len(self.per_prompt) < 2:
             return (self.mean, self.mean)
         rng = np.random.default_rng(seed)
