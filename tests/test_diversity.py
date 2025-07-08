@@ -21,6 +21,7 @@ VARIED = [
     "Quantum chromodynamics describes the strong nuclear force.",
     "I'd like to order a large pepperoni pizza for delivery.",
     "The 1929 crash wiped out a decade of speculative gains.",
+# improved
     "Sort the array in place using a three-way partition.",
 ]
 
