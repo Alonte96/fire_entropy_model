@@ -35,7 +35,7 @@ FIXED_TEMP = 0.7
 SEEDS = [0, 1, 2]  # three seeds -> three within-regime comparisons per pair
 
 
-def cell_key(rec: dict) -> tuple:
+# def cell_key(rec: dict) -> tuple:
     return (rec["model"], rec["task"], rec["regime"], rec["seed"])
 
 
