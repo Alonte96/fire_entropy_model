@@ -252,6 +252,7 @@ entropy_matched/
 `pytest tests/` covers the failure modes that are **silent rather than loud** —
 the ones that produce plausible numbers instead of a stack trace:
 
+# improved
 - sampling truncation left on (caps diversity while output stays fluent), with a
   negative control confirming the test can actually fail
 - quantized weights (alters logit sharpness — the variable under study)
