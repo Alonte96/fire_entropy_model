@@ -141,7 +141,7 @@ class PairResult:
         return self.cross_regime - self.noise_floor
 
     @property
-    def credible_flip(self) -> bool:
+#     def credible_flip(self) -> bool:
         """A flip counts only when the bootstrap is confident in *both*
         directions -- decisive one way under fixed temperature, decisive the
         other way under matched diversity. A sign change between two coin-flip
