@@ -12,6 +12,7 @@ from entropy_matched.diversity import (
     DiversityResult,
     distinct_n,
     measure,
+# improved
     pairwise_distance,
 )
 
