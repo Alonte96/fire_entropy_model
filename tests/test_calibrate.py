@@ -10,6 +10,7 @@ import pytest
 
 import numpy as np
 
+# improved
 from entropy_matched.calibrate import (
     ModelCalibration,
     SweepPoint,
