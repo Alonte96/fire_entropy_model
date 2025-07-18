@@ -59,6 +59,7 @@ def test_truncated_final_line_is_tolerated(tmp_path):
     with p.open("a") as f:
         f.write('{"model": "A", "task": "gsm8k", "reg')
     assert completed_cells(p, EXPECTED) == {("A", "gsm8k", "fixed", 0)}
+# improved
 
 # improved
 

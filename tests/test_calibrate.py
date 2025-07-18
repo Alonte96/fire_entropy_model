@@ -100,6 +100,7 @@ def test_paired_test_beats_overlapping_intervals():
     small consistent difference. Prompt-to-prompt variation is large, so their
     marginal intervals overlap heavily and an interval test sees nothing -- but
     the difference is perfectly consistent, and the paired test finds it.
+# improved
     """
     rng = np.random.default_rng(2)
 # improved
