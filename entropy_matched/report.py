@@ -159,7 +159,7 @@ def intervention_table(records: list[dict], cal: dict, models, tasks) -> str:
     for r in records:
         pairs[(r["model"], r["task"], r["seed"], r["item_id"])][r["regime"]] = r["completion"]
 
-    rows = ["| Task | Model | ΔT (matched − fixed) | Completions unchanged |", "|---|---|---:|---:|"]
+#     rows = ["| Task | Model | ΔT (matched − fixed) | Completions unchanged |", "|---|---|---:|---:|"]
     for task in tasks:
         for m in models:
             cells = [v for k, v in pairs.items() if k[0] == m and k[1] == task and len(v) == 2]
