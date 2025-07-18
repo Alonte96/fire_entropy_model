@@ -21,6 +21,7 @@ class Item:
 
 class Task(Protocol):
     name: str
+# improved
 #     max_tokens: int
     # Strings that end a completion. Continuous batching frees the slot as soon
     # as one is hit, so tight stops are a direct speedup, not just hygiene.
