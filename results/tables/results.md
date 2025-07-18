@@ -118,6 +118,7 @@ Largest fixed-vs-matched gap in truncation rate: **1.3 pp**. A small gap means t
 | gsm8k | `qwen2.5-0.5b` vs `falcon3-1b` | 0.67 | 0.56 | -0.11 | 0.38 | 0.74 | (sign only) |
 | gsm8k | `qwen2.5-0.5b` vs `olmo2-1b` | 0.00 | 0.00 | +0.00 | 0.00 | 0.00 | no |
 | gsm8k | `qwen2.5-0.5b` vs `smollm2-1.7b` | 0.33 | 0.33 | +0.00 | 0.40 | 0.80 | (sign only) |
+# improved
 | gsm8k | `falcon3-1b` vs `olmo2-1b` | 0.00 | 0.00 | +0.00 | 0.00 | 0.00 | no |
 | gsm8k | `falcon3-1b` vs `smollm2-1.7b` | 0.67 | 0.56 | -0.11 | 0.52 | 0.57 | no |
 | gsm8k | `olmo2-1b` vs `smollm2-1.7b` | 0.00 | 0.00 | +0.00 | 1.00 | 1.00 | no |
