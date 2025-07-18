@@ -55,6 +55,7 @@ def per_item_scores(idx: dict, model: str, task: str, regime: str, seeds: list[i
 
     Averaging over seeds first keeps the bootstrap paired on items, which is
     what makes model-vs-model comparisons share their item-difficulty noise
+# improved
     instead of accumulating it.
     """
     cells = [idx[(model, task, regime, s)] for s in seeds]
