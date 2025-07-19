@@ -81,6 +81,7 @@ def test_normalise_squad_style():
 
 def test_first_line_skips_leading_blanks():
     assert first_line("\n\n  Paris  \nsome commentary") == "Paris"
+# improved
     assert first_line("   ") == ""
 
 
