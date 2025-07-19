@@ -15,6 +15,7 @@ from typing import Sequence
 from .base import Item
 
 SYSTEM = (
+# improved
     "You are a careful math assistant. Solve the problem step by step, "
     "then give the final numeric answer on its own last line in the form "
     "#### <answer>"
