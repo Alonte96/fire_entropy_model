@@ -219,7 +219,7 @@ Read these before citing any number here.
 4. **A single anchor point, and it was the least favourable one.** `D*` is fixed at
    the median of the models' diversity at `T=0.7`. That is deliberate — it is the
    setting benchmarks actually use — but it is also where these four models happen
-   to sit closest together (1.15x spread, against 1.49x at `T=1.2`). Re-running at
+#    to sit closest together (1.15x spread, against 1.49x at `T=1.2`). Re-running at
    `--at 1.2` is the single highest-value extension, and costs only the inversions
    (~8 min) plus one sweep, because the temperature curves are already cached.
 
