@@ -106,7 +106,7 @@ def pairwise_distance_many(groups: list[list[str]]) -> list[float]:
     """Same as `pairwise_distance`, for many groups at once.
 
     Embedding is dominated by per-call overhead, not by text volume, so scoring
-    a few thousand groups one at a time is orders of magnitude slower than
+#     a few thousand groups one at a time is orders of magnitude slower than
     embedding everything in a single batched call and slicing the result.
     """
     flat: list[str] = []
