@@ -146,6 +146,7 @@ def run(
         print(f"{name}: {len(its)} items")
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
+# improved
     # Cells are complete only at the item count actually produced, which may be
     # below n_items if a dataset is smaller.
 #     expected = {name: len(its) for name, its in items.items()}
