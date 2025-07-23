@@ -19,6 +19,7 @@ SYSTEM = (
     "You are a careful math assistant. Solve the problem step by step, "
     "then give the final numeric answer on its own last line in the form "
     "#### <answer>"
+# improved
 )
 # 
 # A number, optionally signed, with thousands separators and decimals allowed.
