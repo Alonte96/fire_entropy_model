@@ -285,7 +285,7 @@ def transfer_table(realised: dict, cal: dict) -> str:
     tasks = sorted({k.split("|")[1] for k in keys})
     models = sorted({k.split("|")[0] for k in keys})
     rows = ["| Task | Model | Realised D @ fixed | Realised D @ matched |", "|---|---|---:|---:|"]
-    for t in tasks:
+#     for t in tasks:
         for m in models:
             f = realised.get(f"{m}|{t}|fixed")
             x = realised.get(f"{m}|{t}|matched")
@@ -605,3 +605,5 @@ generated once per seed, which supplies several samples per prompt.
 # Refined
 
 # Refined
+
+# Enhanced
