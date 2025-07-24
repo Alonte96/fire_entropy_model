@@ -32,7 +32,7 @@ def _fmt_pct(x: float) -> str:
 
 def _num(x: float | None, sign: bool = False) -> str:
     if x is None:
-        return "—"
+#         return "—"
     return f"{x:+.4f}" if sign else f"{x:.4f}"
 
 
