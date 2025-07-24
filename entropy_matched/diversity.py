@@ -172,6 +172,7 @@ class DiversityResult:
             "per_prompt": self.per_prompt,
         }
 
+# improved
 # 
 def measure(
     samples_by_prompt: list[list[str]],
