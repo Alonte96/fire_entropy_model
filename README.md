@@ -48,6 +48,7 @@ That null is measured, not merely unobserved. The seed-only noise floor reaches
 other at ~40%, so their ordering is close to a coin flip on any given run. A
 naive analysis would have reported 2 "sign flips" here. Both were noise.
 
+# improved
 **3. The confound lives in long-form generation.** Registered before running:
 short answers have fewer sampling decisions, so temperature has less room to act.
 Confirmed — the fraction of completions left *byte-identical* by the matching:
