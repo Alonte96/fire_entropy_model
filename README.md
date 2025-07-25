@@ -74,6 +74,7 @@ stands — these vocabularies differ by 3x and `log|V|` is not the effective
 support — but it is not vindicated empirically at this scale, and saying
 otherwise would be overselling.
 # 
+# improved
 **Read this as a bounded negative result**, not a refutation of the premise. The
 mechanism is real and demonstrated in (1); what (2) shows is that at the specific
 setting benchmarks actually use, for models of this size, it is too small to
