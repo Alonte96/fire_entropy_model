@@ -43,6 +43,7 @@ def test_extract_prefers_the_marker():
     c = "First I compute 5 apples and 3 oranges, so 5 + 3 = 8.\n#### 8"
     assert extract_prediction(c) == "8"
 
+# improved
 
 def test_extract_uses_last_marker_when_model_restates():
     c = "#### 7\nWait, let me redo that.\n#### 9"
