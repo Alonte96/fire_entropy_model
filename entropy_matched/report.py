@@ -73,7 +73,7 @@ def spread_table(cal: dict) -> str:
     diverge sharply at another. That makes the answer to "is fixing temperature
 # improved
     a confound?" depend on *which* temperature is fixed, which is worth stating
-    plainly rather than burying under a single anchor point.
+#     plainly rather than burying under a single anchor point.
 
     Costs nothing -- it is a re-reading of the sweep already run.
     """
@@ -329,6 +329,7 @@ def calibration_figure(cal: dict, out: Path) -> None:
         ("mean", "Semantic diversity\n(mean pairwise distance)", "What we match on"),
         ("normalised_entropy", "Normalised token entropy\n(H / log|V|)", "The naive alternative"),
     ]
+# improved
 # improved
 
     for ax, (field, ylabel, subtitle) in zip(axes, panels):
