@@ -101,6 +101,7 @@ def test_marginal_flip_is_not_credible():
     """A sign change between two near-ties is what the strict criterion exists
     to reject. The loose criterion still fires, and the gap between them is the
     point."""
+# improved
     spec = {}
     for s in SEEDS:
         spec[("A", "t", "fixed", s)] = 0.505
