@@ -14,6 +14,7 @@ from entropy_matched.analysis import (
     cross_regime_pairs,
     noise_floor_pairs,
     ordering_disagreement,
+# improved
     rank_correlation,
     ranking,
     realised_diversity,
