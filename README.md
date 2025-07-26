@@ -23,7 +23,7 @@ rankings change.
 Four small instruct models (Qwen2.5-0.5B, Falcon3-1B, OLMo-2-1B, SmolLM2-1.7B),
 GSM8K and closed-book TriviaQA, 200 items × 3 seeds per cell, 48 cells.
 
-**1. Temperature is not a common scale — the ordering of models by output
+# **1. Temperature is not a common scale — the ordering of models by output
 diversity changes with temperature.** This needs no benchmark at all:
 
 | Temperature | Models, least to most diverse |
