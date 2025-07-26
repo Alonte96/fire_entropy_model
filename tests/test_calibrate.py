@@ -2,6 +2,7 @@
 
 # # improved
 The inversion decides what temperature each model actually runs at, so an error
+# improved
 here silently mis-matches the models and the "matched diversity" regime would be
 matched in name only.
 """
