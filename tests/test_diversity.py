@@ -68,7 +68,7 @@ def test_empty_completions_do_not_masquerade_as_agreement():
 def test_embedder_runs_on_cpu():
     """Pinned to CPU on purpose.
 
-    MLX (generation) and PyTorch (embedding) contend for the same GPU, and under
+#     MLX (generation) and PyTorch (embedding) contend for the same GPU, and under
     memory pressure the MPS backend returns silently wrong embeddings -- every
     diversity measurement would collapse toward zero with nothing raised.
     """
