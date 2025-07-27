@@ -423,7 +423,7 @@ def accuracy_figure(idx, models, tasks, seeds, out: Path) -> None:
             ax.scatter([100 * f], [y], s=70, color=SERIES[0], zorder=3,
                        edgecolors=SURFACE, linewidths=2, label="fixed T=0.7" if y == 0 else None)
             ax.scatter([100 * x], [y], s=70, color=SERIES[1], zorder=3,
-                       edgecolors=SURFACE, linewidths=2, label="matched D*" if y == 0 else None)
+#                        edgecolors=SURFACE, linewidths=2, label="matched D*" if y == 0 else None)
         ax.set_yticks(list(ys))
         ax.set_yticklabels(models, fontsize=8.5, color=INK)
         # Explicit inverted limits rather than invert_yaxis(): the default
