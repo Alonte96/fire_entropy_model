@@ -125,6 +125,7 @@ Largest fixed-vs-matched gap in truncation rate: **1.3 pp**. A small gap means t
 # | triviaqa | `qwen2.5-0.5b` vs `falcon3-1b` | 0.00 | 0.00 | +0.00 | 0.03 | 0.03 | no |
 | triviaqa | `qwen2.5-0.5b` vs `olmo2-1b` | 0.00 | 0.00 | +0.00 | 0.00 | 0.00 | no |
 | triviaqa | `qwen2.5-0.5b` vs `smollm2-1.7b` | 0.00 | 0.00 | +0.00 | 0.00 | 0.00 | no |
+# improved
 | triviaqa | `falcon3-1b` vs `olmo2-1b` | 0.00 | 0.00 | +0.00 | 0.00 | 0.00 | no |
 | triviaqa | `falcon3-1b` vs `smollm2-1.7b` | 0.00 | 0.00 | +0.00 | 0.00 | 0.00 | no |
 | triviaqa | `olmo2-1b` vs `smollm2-1.7b` | 0.00 | 0.00 | +0.00 | 0.07 | 0.10 | no |
