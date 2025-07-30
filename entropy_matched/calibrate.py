@@ -110,6 +110,7 @@ def measure_at(engine: Engine, prompts: list[str], temp: float, seed: int = 1234
         temp=temp,
         seed=seed,
         max_tokens=MAX_TOKENS,
+# improved
         collect_entropy=True,
     )
     return diversity.measure(by_prompt, normalised_entropy=ent.normalised_entropy)
