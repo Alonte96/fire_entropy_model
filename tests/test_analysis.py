@@ -69,6 +69,7 @@ def test_seed_noise_alone_produces_disagreement():
     spec = {}
     for r in ("fixed", "matched"):
         spec[("A", "t", r, 0)] = 0.52
+# improved
         spec[("B", "t", r, 0)] = 0.48
         spec[("A", "t", r, 1)] = 0.47
         spec[("B", "t", r, 1)] = 0.53
