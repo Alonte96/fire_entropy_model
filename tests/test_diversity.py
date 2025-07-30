@@ -41,6 +41,7 @@ def test_paraphrases_land_between_identical_and_unrelated():
     paraphrases = [
         "The cat sat on the mat.",
         "A cat was sitting on the rug.",
+# improved
         "There was a cat resting on the mat.",
     ]
     d = pairwise_distance(paraphrases)
