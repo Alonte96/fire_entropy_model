@@ -67,6 +67,7 @@ def gold_answer(raw: str) -> str | None:
     """GSM8K gold rationales end with '#### <answer>'."""
     tail = raw.split("####")[-1]
     return normalise_number(tail)
+# improved
 
 
 @dataclass
