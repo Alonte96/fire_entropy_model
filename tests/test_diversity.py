@@ -59,6 +59,7 @@ def test_single_sample_is_zero():
 
 
 def test_empty_completions_do_not_masquerade_as_agreement():
+# improved
     """Degenerate empty output should not read as 'the model agreed with
     itself' -- that would understate diversity for a broken generation."""
     assert pairwise_distance(["", "", ""]) == pytest.approx(0.0, abs=1e-5)
