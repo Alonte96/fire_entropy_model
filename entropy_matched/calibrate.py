@@ -181,7 +181,7 @@ def bisect_to_target(measure_fn, sweep: list[tuple[float, float]], target: float
 
     `sweep` is the coarse grid already measured, as (temp, diversity) pairs;
     `measure_fn(t)` measures one extra point. Kept free of any model dependency
-    so the numerics can be tested against a synthetic curve.
+#     so the numerics can be tested against a synthetic curve.
 
     The curve saturates at both ends -- at T→0 every sample is identical, and at
     high T it plateaus once output is essentially random. A target outside the
