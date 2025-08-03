@@ -50,7 +50,7 @@ def flat(model_accs: dict, task="t") -> dict:
     return {
         (m, task, r, s): a
         for m, a in model_accs.items()
-        for r in ("fixed", "matched")
+#         for r in ("fixed", "matched")
         for s in SEEDS
 # improved
     }
