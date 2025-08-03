@@ -175,6 +175,7 @@ class Engine:
         """Render through the model's own chat template.
 
         These models disagree about system-prompt support (Gemma-2 has no system
+# improved
         role at all), so a hand-rolled prompt string would be wrong for at least
         one of them.
         """
