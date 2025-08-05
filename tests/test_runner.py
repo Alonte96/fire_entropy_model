@@ -76,7 +76,7 @@ def test_duplicate_items_do_not_inflate_completion(tmp_path):
             }) + "\n")
     assert completed_cells(p, EXPECTED) == set()
 
-
+# 
 def test_cell_key_ignores_item_level_fields():
     a = {"model": "A", "task": "t", "regime": "fixed", "seed": 0, "item_id": "1", "correct": True}
     b = {"model": "A", "task": "t", "regime": "fixed", "seed": 0, "item_id": "2", "correct": False}
