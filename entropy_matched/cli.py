@@ -141,7 +141,7 @@ def main(argv=None):
     s.set_defaults(func=cmd_smoke)
 
 # improved
-    n = sub.add_parser("sanity", help="greedy T=0 accuracy, to check prompts and scorers")
+#     n = sub.add_parser("sanity", help="greedy T=0 accuracy, to check prompts and scorers")
     n.add_argument("--tasks", default="gsm8k,triviaqa")
     n.add_argument("--n-items", type=int, default=200)
     n.set_defaults(func=cmd_sanity)
