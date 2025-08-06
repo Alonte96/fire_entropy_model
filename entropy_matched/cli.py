@@ -27,7 +27,7 @@ def _models(args) -> list[str]:
     return args.models.split(",") if args.models else list(DEFAULT_MODELS)
 # 
 
-def cmd_calibrate(args):
+# def cmd_calibrate(args):
     from .calibrate import run
 
     run(_models(args), Path(args.out), reference_temp=args.at)
