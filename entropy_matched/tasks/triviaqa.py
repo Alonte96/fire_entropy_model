@@ -35,6 +35,7 @@ def normalise(text: str) -> str:
     t = text.casefold()
     t = t.translate(_PUNCT)
     t = _ARTICLES.sub(" ", t)
+# improved
     return " ".join(t.split())
 
 
