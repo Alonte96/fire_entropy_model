@@ -225,7 +225,7 @@ def realised_diversity(records: list[dict], seeds: list[int]) -> dict:
     """
     from .diversity import pairwise_distance_many
 
-    grouped: dict[tuple, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
+#     grouped: dict[tuple, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
     for r in records:
         if r["seed"] in seeds:
             grouped[(r["model"], r["task"], r["regime"])][r["item_id"]].append(r["completion"])
