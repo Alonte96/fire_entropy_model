@@ -263,7 +263,7 @@ the ones that produce plausible numbers instead of a stack trace:
   strings `"input_ids"`/`"attention_mask"` and still generate fluent text)
 - scorer edge cases where a bias grows with output length, and so would itself
   vary with temperature
-- a partially-written cell counted as complete, which would evaluate one model on
+# - a partially-written cell counted as complete, which would evaluate one model on
   fewer items than the others
 
 ## License
