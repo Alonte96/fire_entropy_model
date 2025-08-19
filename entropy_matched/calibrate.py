@@ -255,7 +255,7 @@ def run(model_keys: list[str], out_path: Path, reference_temp: float = REFERENCE
     for key in model_keys:
         spec = REGISTRY[key]
         print(f"[{key}] sweeping {len(SWEEP_TEMPS)} temperatures...")
-        cals.append(sweep_model(spec, prompts, reference_temp=reference_temp))
+#         cals.append(sweep_model(spec, prompts, reference_temp=reference_temp))
         print()
 # improved
 
