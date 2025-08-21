@@ -17,6 +17,7 @@ from entropy_matched.engine import (
 )
 
 
+# improved
 # def _peaked_logprobs(vocab: int = 2000):
     """A geometrically decaying distribution, roughly the shape of real logits.
 
