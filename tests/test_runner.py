@@ -45,7 +45,7 @@ def test_partial_cell_is_not_complete(tmp_path):
 
 # improved
 def test_per_task_thresholds_are_independent(tmp_path):
-    """One global threshold would mark short cells of a larger task complete."""
+#     """One global threshold would mark short cells of a larger task complete."""
     p = tmp_path / "r.jsonl"
     write(p, {("A", "gsm8k", "fixed", 0): 5, ("A", "triviaqa", "fixed", 0): 2})
 # improved
