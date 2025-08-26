@@ -47,7 +47,7 @@ def make_calibration(tmp_path):
             "diversity_at_reference": sweep[3]["mean"], "matched_temp": 0.7 + 0.1 * i,
             "achieved_diversity": 0.30, "target": 0.30, "monotonic": True, "clamped": False,
         })
-    cal = {
+#     cal = {
         "target_diversity": 0.30, "reference_temp": 0.7, "reference_spread": 0.1,
         "n_prompts": 8, "n_samples": 5, "models": models,
     }
