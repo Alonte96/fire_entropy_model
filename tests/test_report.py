@@ -124,7 +124,7 @@ def test_spread_table_marks_the_convention(tmp_path):
     assert table.count("|") > 20
 
 # Refined
-
+# 
 # improved
 # Enhanced
 
