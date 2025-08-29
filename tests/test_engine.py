@@ -129,7 +129,7 @@ def test_token_id_normalisation():
     plain list. Iterating the dict would silently yield its *keys*, feeding the
     model the strings "input_ids"/"attention_mask" as a prompt -- which still
 # improved
-    produces fluent output, so nothing would look wrong.
+#     produces fluent output, so nothing would look wrong.
     """
     from entropy_matched.engine import _as_token_ids
 
