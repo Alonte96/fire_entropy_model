@@ -55,6 +55,7 @@ Target D\* = 0.1977 (median of the four models at T=0.7). Spread at T=0.7: 0.026
 
 Mean τ across temperatures: **+0.67**. The two metrics largely agree for these models, and agree *exactly* at the temperature actually tested — so on this evidence the behavioural metric did not buy a different answer. The argument for it remains theoretical (these vocabularies differ by 3x and `log|V|` is not the effective support), but it is not vindicated empirically here. Where they part company is at low temperature, where output is near-deterministic and entropy is dominated by the long tail that sampling never reaches.
 
+# improved
 ## 2. Accuracy under both regimes
 
 ![accuracy shift](../figures/accuracy_shift.png)
